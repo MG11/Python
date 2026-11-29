@@ -1,0 +1,12 @@
+id: 271
+title: "Encode Decode String"
+slug: "encode-decode-string"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/string/271_encode_decode_string.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 152
+title: "Maximum Product Subarray"
+slug: "maximum-product-subarray"
+difficulty: "Medium"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: ["Capital One"]
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/maximum-product-subarray"
+original_paths: ["152-maximum-product-subarray/README.md", "152-maximum-product-subarray/maximum-product-subarray.py", "capitalOne/152-maximum-product-subarray/Notes.md", "capitalOne/152-maximum-product-subarray/README.md", "capitalOne/152-maximum-product-subarray/maximum-product-subarray.py", "leetcode/LC/array/0152_max_product_subarray.cpp", "leetcode/LC/array/152-maximum-product-subarray/README.md", "leetcode/LC/array/152-maximum-product-subarray/maximum-product-subarray.py"]
+removed_exact_duplicates: 2

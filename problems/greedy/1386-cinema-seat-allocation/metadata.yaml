@@ -1,0 +1,12 @@
+id: 1386
+title: "Cinema Seat Allocation"
+slug: "cinema-seat-allocation"
+difficulty: "Unknown"
+primary_topic: "greedy"
+topics: ["greedy"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/greedy/1386_cinema_seat_allocation.py"]
+removed_exact_duplicates: 0

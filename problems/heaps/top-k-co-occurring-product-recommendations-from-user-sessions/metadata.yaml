@@ -1,0 +1,12 @@
+id: null
+title: "Top K Co Occurring Product Recommendations From User Sessions"
+slug: "top-k-co-occurring-product-recommendations-from-user-sessions"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: ["eBay"]
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["ebay/Top K Co-Occurring Product Recommendations from User Sessions/Top K Co-Occurring Product Recommendations from User Sessions.md", "ebay/Top K Co-Occurring Product Recommendations from User Sessions/Top K Co-Occurring Product Recommendations from User Sessions.py"]
+removed_exact_duplicates: 0

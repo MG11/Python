@@ -1,0 +1,12 @@
+id: 1405
+title: "Longest Happy String"
+slug: "longest-happy-string"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/string/1405_longest_happy_string.py"]
+removed_exact_duplicates: 0

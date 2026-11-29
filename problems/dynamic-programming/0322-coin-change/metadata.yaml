@@ -1,0 +1,12 @@
+id: 322
+title: "Coin Change"
+slug: "coin-change"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/coin-change"
+original_paths: ["322-coin-change/README.md", "322-coin-change/coin-change.py", "leetcode/LC/DP/unbounded_knapsack/322_coin_change.py"]
+removed_exact_duplicates: 0

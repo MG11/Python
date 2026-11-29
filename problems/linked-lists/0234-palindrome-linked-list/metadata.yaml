@@ -1,0 +1,12 @@
+id: 234
+title: "Palindrome Linked List"
+slug: "palindrome-linked-list"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists", "stacks-queues"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0234_pallindrome_linkedlist.py", "leetcode/LC/stack/0234_pallindrome_linked_list.py"]
+removed_exact_duplicates: 0

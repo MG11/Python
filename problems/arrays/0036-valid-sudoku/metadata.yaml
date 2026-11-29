@@ -1,0 +1,12 @@
+id: 36
+title: "Valid Sudoku"
+slug: "valid-sudoku"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0036_valid_sudoku.py", "leetcode/LC/array/0036_valid_susoku.cpp"]
+removed_exact_duplicates: 0

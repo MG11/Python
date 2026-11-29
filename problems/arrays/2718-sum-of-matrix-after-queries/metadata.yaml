@@ -1,0 +1,12 @@
+id: 2718
+title: "Sum Of Matrix After Queries"
+slug: "sum-of-matrix-after-queries"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["Salesfoce/2718_Sum_of_Matrix_After_Queries.py", "leetcode/LC/array/2718_sum_of_matrix_after_queries.py"]
+removed_exact_duplicates: 0

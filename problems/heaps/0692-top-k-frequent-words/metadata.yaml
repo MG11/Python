@@ -1,0 +1,12 @@
+id: 692
+title: "Top K Frequent Words"
+slug: "top-k-frequent-words"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/0692_top_k_frequent_words.py"]
+removed_exact_duplicates: 0

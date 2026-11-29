@@ -1,0 +1,12 @@
+id: 104
+title: "Maximum Depth Of Binary Tree"
+slug: "maximum-depth-of-binary-tree"
+difficulty: "Easy"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/maximum-depth-of-binary-tree"
+original_paths: ["104-maximum-depth-of-binary-tree/README.md", "104-maximum-depth-of-binary-tree/maximum-depth-of-binary-tree.py", "leetcode/LC/tree/0104_maximum_depth_of_binary_tree.cpp"]
+removed_exact_duplicates: 0

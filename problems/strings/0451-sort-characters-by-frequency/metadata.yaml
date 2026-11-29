@@ -1,0 +1,12 @@
+id: 451
+title: "Sort Characters By Frequency"
+slug: "sort-characters-by-frequency"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/string/0451_sort_characters_by_frequency.py"]
+removed_exact_duplicates: 0

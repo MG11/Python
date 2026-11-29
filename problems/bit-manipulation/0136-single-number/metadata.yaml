@@ -1,0 +1,12 @@
+id: 136
+title: "Single Number"
+slug: "single-number"
+difficulty: "Easy"
+primary_topic: "bit-manipulation"
+topics: ["bit-manipulation"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/single-number"
+original_paths: ["136-single-number/README.md", "136-single-number/single-number.py", "leetcode/LC/bits/0136_single_number.py", "leetcode/LC/bits/136-single-number/README.md", "leetcode/LC/bits/136-single-number/single-number.py"]
+removed_exact_duplicates: 1

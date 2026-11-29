@@ -1,0 +1,12 @@
+id: 207
+title: "Course Schedule"
+slug: "course-schedule"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/course-schedule"
+original_paths: ["207-course-schedule/README.md", "207-course-schedule/course-schedule.py", "leetcode/LC/graph/topological_sorting/0202_course_schedule.py"]
+removed_exact_duplicates: 0

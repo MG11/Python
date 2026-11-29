@@ -1,0 +1,12 @@
+id: 2
+title: "Add Two Numbers"
+slug: "add-two-numbers"
+difficulty: "Medium"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/add-two-numbers"
+original_paths: ["leetcode/LC/linkedlist/0002_add_numbers.py", "topFrequent/2-add-two-numbers/README.md", "topFrequent/2-add-two-numbers/add-two-numbers.py"]
+removed_exact_duplicates: 0

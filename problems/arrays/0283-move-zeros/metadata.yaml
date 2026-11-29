@@ -1,0 +1,12 @@
+id: 283
+title: "Move Zeros"
+slug: "move-zeros"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/array/0283_move_zeros.cpp", "leetcode/LC/array/0283_move_zeros.py"]
+removed_exact_duplicates: 0

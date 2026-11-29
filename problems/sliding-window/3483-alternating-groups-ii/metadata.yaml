@@ -1,0 +1,12 @@
+id: 3483
+title: "Alternating Groups Ii"
+slug: "alternating-groups-ii"
+difficulty: "Medium"
+primary_topic: "sliding-window"
+topics: ["sliding-window"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/alternating-groups-ii"
+original_paths: ["Salesfoce/3483-alternating-groups-ii/README.md", "Salesfoce/3483-alternating-groups-ii/alternating-groups-ii.py"]
+removed_exact_duplicates: 0

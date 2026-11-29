@@ -1,0 +1,12 @@
+id: null
+title: "Time Planner"
+slug: "time-planner"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/array/time_planner.cpp"]
+removed_exact_duplicates: 0

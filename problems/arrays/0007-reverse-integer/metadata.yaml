@@ -1,0 +1,12 @@
+id: 7
+title: "Reverse Integer"
+slug: "reverse-integer"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/array/0007_reverse_integer.cpp", "leetcode/LC/array/0007_reverse_integer.py"]
+removed_exact_duplicates: 0

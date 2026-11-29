@@ -1,0 +1,12 @@
+id: 394
+title: "Decode String"
+slug: "decode-string"
+difficulty: "Medium"
+primary_topic: "strings"
+topics: ["stacks-queues", "strings"]
+companies: ["Agoda"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/decode-string"
+original_paths: ["394-decode-string/README.md", "394-decode-string/decode-string.py", "Agoda2/394-decode-string/README.md", "Agoda2/394-decode-string/decode-string.py", "leetcode/LC/stack/0394_decode_string.py", "leetcode/LC/stack/394-decode-string/README.md", "leetcode/LC/stack/394-decode-string/decode-string.py"]
+removed_exact_duplicates: 2

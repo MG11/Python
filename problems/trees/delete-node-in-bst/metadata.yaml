@@ -1,0 +1,12 @@
+id: null
+title: "Delete Node In Bst"
+slug: "delete-node-in-bst"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/bst/delete_node_in_bst.py"]
+removed_exact_duplicates: 0

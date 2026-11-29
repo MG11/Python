@@ -1,0 +1,12 @@
+id: 435
+title: "Overlapping Intervals"
+slug: "overlapping-intervals"
+difficulty: "Unknown"
+primary_topic: "intervals"
+topics: ["intervals"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/intervals/435_overlapping_intervals.py"]
+removed_exact_duplicates: 0

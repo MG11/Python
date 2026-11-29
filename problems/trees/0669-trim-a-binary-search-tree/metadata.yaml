@@ -1,0 +1,12 @@
+id: 669
+title: "Trim A Binary Search Tree"
+slug: "trim-a-binary-search-tree"
+difficulty: "Medium"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/trim-a-binary-search-tree"
+original_paths: ["669-trim-a-binary-search-tree/README.md", "669-trim-a-binary-search-tree/trim-a-binary-search-tree.py"]
+removed_exact_duplicates: 0

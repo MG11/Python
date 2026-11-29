@@ -1,0 +1,12 @@
+id: 704
+title: "Binary Search"
+slug: "binary-search"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/array/binary_search/0704_binary_search.cpp"]
+removed_exact_duplicates: 0

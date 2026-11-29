@@ -1,0 +1,12 @@
+id: 239
+title: "Sliding Window Maximum"
+slug: "sliding-window-maximum"
+difficulty: "Hard"
+primary_topic: "sliding-window"
+topics: ["sliding-window", "stacks-queues"]
+companies: ["eBay"]
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/sliding-window-maximum"
+original_paths: ["239-sliding-window-maximum/README.md", "239-sliding-window-maximum/sliding-window-maximum.py", "ebay/239- sliding_window_maximum.py", "leetcode/LC/array/sliding_Window/239_sliding_window_maximum.py", "leetcode/LC/queue/0239_sliding_window_maximum.cpp"]
+removed_exact_duplicates: 0

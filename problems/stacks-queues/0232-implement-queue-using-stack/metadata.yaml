@@ -1,0 +1,12 @@
+id: 232
+title: "Implement Queue Using Stack"
+slug: "implement-queue-using-stack"
+difficulty: "Unknown"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/queue/0232_implement_queue_using_stack.cpp"]
+removed_exact_duplicates: 0

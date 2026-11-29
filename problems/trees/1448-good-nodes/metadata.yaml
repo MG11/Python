@@ -1,0 +1,12 @@
+id: 1448
+title: "Good Nodes"
+slug: "good-nodes"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/1448_good_nodes.cpp", "leetcode/LC/tree/1448_good_nodes.py"]
+removed_exact_duplicates: 0

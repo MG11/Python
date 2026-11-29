@@ -1,0 +1,12 @@
+id: 1143
+title: "Longest Common Subsequence"
+slug: "longest-common-subsequence"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/longest-common-subsequence"
+original_paths: ["1250-longest-common-subsequence/README.md", "1250-longest-common-subsequence/longest-common-subsequence.py", "leetcode/LC/DP/LCS/1143_longest_common_subsequence.py"]
+removed_exact_duplicates: 0

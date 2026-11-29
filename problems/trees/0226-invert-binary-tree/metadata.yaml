@@ -1,0 +1,12 @@
+id: 226
+title: "Invert Binary Tree"
+slug: "invert-binary-tree"
+difficulty: "Easy"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/invert-binary-tree"
+original_paths: ["226-invert-binary-tree/README.md", "226-invert-binary-tree/invert-binary-tree.py", "leetcode/LC/tree/0226_invert_binary_tree.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 211
+title: "Design Word Dictionary"
+slug: "design-word-dictionary"
+difficulty: "Unknown"
+primary_topic: "tries"
+topics: ["tries"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/trie/211_design_word_dictionary.py"]
+removed_exact_duplicates: 0

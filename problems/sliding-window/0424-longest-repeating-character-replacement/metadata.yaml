@@ -1,0 +1,12 @@
+id: 424
+title: "Longest Repeating Character Replacement"
+slug: "longest-repeating-character-replacement"
+difficulty: "Medium"
+primary_topic: "sliding-window"
+topics: ["sliding-window"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/longest-repeating-character-replacement"
+original_paths: ["424-longest-repeating-character-replacement/README.md", "424-longest-repeating-character-replacement/longest-repeating-character-replacement.py", "leetcode/LC/array/sliding_Window/0474_longest_repeating_character_replacement.py", "leetcode/LC/array/sliding_Window/424-longest-repeating-character-replacement/README.md", "leetcode/LC/array/sliding_Window/424-longest-repeating-character-replacement/longest-repeating-character-replacement.py"]
+removed_exact_duplicates: 0

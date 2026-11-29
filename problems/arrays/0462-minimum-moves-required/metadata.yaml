@@ -1,0 +1,12 @@
+id: 462
+title: "Minimum Moves Required"
+slug: "minimum-moves-required"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0462_minimum_moves_required.py"]
+removed_exact_duplicates: 0

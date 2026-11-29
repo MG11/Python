@@ -1,0 +1,12 @@
+id: 125
+title: "Valid Palindrome"
+slug: "valid-palindrome"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/125_valid_pallindrome.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 701
+title: "Insert In Bst"
+slug: "insert-in-bst"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0701_insert_in_bst.cpp"]
+removed_exact_duplicates: 0

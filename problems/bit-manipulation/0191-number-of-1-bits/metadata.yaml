@@ -1,0 +1,12 @@
+id: 191
+title: "Number Of 1 Bits"
+slug: "number-of-1-bits"
+difficulty: "Easy"
+primary_topic: "bit-manipulation"
+topics: ["bit-manipulation"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/number-of-1-bits"
+original_paths: ["191-number-of-1-bits/README.md", "191-number-of-1-bits/number-of-1-bits.py", "leetcode/LC/bits/0191_count_1_bits.py", "leetcode/LC/bits/191-number-of-1-bits/README.md", "leetcode/LC/bits/191-number-of-1-bits/number-of-1-bits.py"]
+removed_exact_duplicates: 1

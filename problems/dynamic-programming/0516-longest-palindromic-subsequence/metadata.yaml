@@ -1,0 +1,12 @@
+id: 516
+title: "Longest Palindromic Subsequence"
+slug: "longest-palindromic-subsequence"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/LCS/0516_longest_pallindromic_subsequence.py"]
+removed_exact_duplicates: 0

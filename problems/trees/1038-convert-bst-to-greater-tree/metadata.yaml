@@ -1,0 +1,12 @@
+id: 1038
+title: "Convert Bst To Greater Tree"
+slug: "convert-bst-to-greater-tree"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/1038_convert_bst_to_greater_tree.cpp"]
+removed_exact_duplicates: 0

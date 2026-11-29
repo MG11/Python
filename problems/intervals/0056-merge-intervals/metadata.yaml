@@ -1,0 +1,12 @@
+id: 56
+title: "Merge Intervals"
+slug: "merge-intervals"
+difficulty: "Medium"
+primary_topic: "intervals"
+topics: ["intervals"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/merge-intervals"
+original_paths: ["leetcode/LC/_c++code/array/intervals/0056_merge_intervals.cpp", "leetcode/LC/array/intervals/0056_merge_intervals.py", "topFrequent/56-merge-intervals/README.md", "topFrequent/56-merge-intervals/merge-intervals.py"]
+removed_exact_duplicates: 0

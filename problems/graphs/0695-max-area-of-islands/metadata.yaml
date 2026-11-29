@@ -1,0 +1,12 @@
+id: 695
+title: "Max Area Of Islands"
+slug: "max-area-of-islands"
+difficulty: "Unknown"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/graph/dfs/0695_max_area_of_islands.py"]
+removed_exact_duplicates: 0

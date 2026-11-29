@@ -1,0 +1,12 @@
+id: 217
+title: "Contains Duplicate"
+slug: "contains-duplicate"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0217_contains_duplicate.py"]
+removed_exact_duplicates: 0

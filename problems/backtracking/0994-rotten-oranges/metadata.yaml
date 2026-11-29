@@ -1,0 +1,12 @@
+id: 994
+title: "Rotten Oranges"
+slug: "rotten-oranges"
+difficulty: "Unknown"
+primary_topic: "backtracking"
+topics: ["backtracking"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/Recursion/994_rotten_oranges.py"]
+removed_exact_duplicates: 0

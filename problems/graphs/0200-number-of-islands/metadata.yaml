@@ -1,0 +1,12 @@
+id: 200
+title: "Number Of Islands"
+slug: "number-of-islands"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/number-of-islands"
+original_paths: ["200-number-of-islands/README.md", "200-number-of-islands/number-of-islands.py", "leetcode/LC/graph/dfs/0200_number_of_islands.py", "topFrequent/200-number-of-islands/README.md", "topFrequent/200-number-of-islands/number-of-islands.py"]
+removed_exact_duplicates: 1

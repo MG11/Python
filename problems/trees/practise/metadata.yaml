@@ -1,0 +1,12 @@
+id: null
+title: "Practise"
+slug: "practise"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/practise.py"]
+removed_exact_duplicates: 0

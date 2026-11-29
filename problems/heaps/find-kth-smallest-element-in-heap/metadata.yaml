@@ -1,0 +1,12 @@
+id: null
+title: "Find Kth Smallest Element In Heap"
+slug: "find-kth-smallest-element-in-heap"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/find_kth_smallest_element_in_heap.py"]
+removed_exact_duplicates: 0

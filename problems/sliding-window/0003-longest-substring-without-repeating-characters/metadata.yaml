@@ -1,0 +1,12 @@
+id: 3
+title: "Longest Substring Without Repeating Characters"
+slug: "longest-substring-without-repeating-characters"
+difficulty: "Medium"
+primary_topic: "sliding-window"
+topics: ["sliding-window", "strings"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/longest-substring-without-repeating-characters"
+original_paths: ["3-longest-substring-without-repeating-characters/README.md", "3-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.py", "leetcode/LC/_c++code/array/slidingwindow/0003_longest_string_without_repeating_characters.cpp", "leetcode/LC/array/sliding_Window/0003_longest_substring_without_repeating_characters.py", "topFrequent/3-longest-substring-without-repeating-characters/README.md", "topFrequent/3-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.py"]
+removed_exact_duplicates: 1

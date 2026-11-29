@@ -1,0 +1,12 @@
+id: 2809
+title: "Create Hello World Function"
+slug: "create-hello-world-function"
+difficulty: "Easy"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["JavaScript"]
+problem_url: "https://leetcode.com/problems/create-hello-world-function"
+original_paths: ["topFrequent/2809-create-hello-world-function/README.md", "topFrequent/2809-create-hello-world-function/create-hello-world-function.js"]
+removed_exact_duplicates: 0

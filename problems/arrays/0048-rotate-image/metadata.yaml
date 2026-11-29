@@ -1,0 +1,12 @@
+id: 48
+title: "Rotate Image"
+slug: "rotate-image"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/array/0048_rotate_image.cpp", "leetcode/LC/array/0048_rotate_image.py"]
+removed_exact_duplicates: 0

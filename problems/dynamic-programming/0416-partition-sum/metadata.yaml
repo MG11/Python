@@ -1,0 +1,12 @@
+id: 416
+title: "Partition Sum"
+slug: "partition-sum"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/subset/0416.partition_sum.cpp", "leetcode/LC/DP/subset/0416_partition_sum.py"]
+removed_exact_duplicates: 0

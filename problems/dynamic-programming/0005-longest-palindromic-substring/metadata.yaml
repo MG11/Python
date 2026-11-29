@@ -1,0 +1,12 @@
+id: 5
+title: "Longest Palindromic Substring"
+slug: "longest-palindromic-substring"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming", "strings", "arrays"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/longest-palindromic-substring"
+original_paths: ["leetcode/LC/DP/LCS/0005_longest_pallindromic_substring.cpp", "leetcode/LC/DP/LCS/0005_longest_pallindromic_substring.py", "leetcode/LC/array/0005_longest_pallindromic_substring.cpp", "topFrequent/5-longest-palindromic-substring/README.md", "topFrequent/5-longest-palindromic-substring/longest-palindromic-substring.py"]
+removed_exact_duplicates: 0

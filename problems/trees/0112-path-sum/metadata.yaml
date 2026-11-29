@@ -1,0 +1,12 @@
+id: 112
+title: "Path Sum"
+slug: "path-sum"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0112_path_sum.cpp"]
+removed_exact_duplicates: 0

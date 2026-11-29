@@ -1,0 +1,12 @@
+id: 240
+title: "Search 2 D Matrix"
+slug: "search-2-d-matrix"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/binary_search/0240_search_2D_matrix.py"]
+removed_exact_duplicates: 0

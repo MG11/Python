@@ -1,0 +1,12 @@
+id: 437
+title: "Path Sum Iii"
+slug: "path-sum-iii"
+difficulty: "Medium"
+primary_topic: "trees"
+topics: ["trees"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/path-sum-iii"
+original_paths: ["Salesfoce/437-path-sum-iii/README.md", "Salesfoce/437-path-sum-iii/path-sum-iii.py"]
+removed_exact_duplicates: 0

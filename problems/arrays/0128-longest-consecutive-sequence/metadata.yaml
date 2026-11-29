@@ -1,0 +1,12 @@
+id: 128
+title: "Longest Consecutive Sequence"
+slug: "longest-consecutive-sequence"
+difficulty: "Medium"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/longest-consecutive-sequence"
+original_paths: ["128-longest-consecutive-sequence/README.md", "128-longest-consecutive-sequence/longest-consecutive-sequence.py", "leetcode/LC/array/0128_longest_consecutive_subsequence.py"]
+removed_exact_duplicates: 0

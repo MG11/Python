@@ -1,0 +1,12 @@
+id: 347
+title: "Top K Frequent Elements"
+slug: "top-k-frequent-elements"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/0347_top_k_frequent_elements.cpp", "leetcode/LC/heaps/0347_top_k_frequent_elements.py"]
+removed_exact_duplicates: 0

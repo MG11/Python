@@ -1,0 +1,12 @@
+id: 417
+title: "Pacific Atlantic Water Flow"
+slug: "pacific-atlantic-water-flow"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/pacific-atlantic-water-flow"
+original_paths: ["417-pacific-atlantic-water-flow/README.md", "417-pacific-atlantic-water-flow/pacific-atlantic-water-flow.py", "leetcode/LC/graph/dfs/0417_pacific_atlantic_water_flow.py"]
+removed_exact_duplicates: 0

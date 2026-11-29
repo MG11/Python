@@ -1,0 +1,12 @@
+id: 23
+title: "Merge K Sorted Linked List"
+slug: "merge-k-sorted-linked-list"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/0023_merge_k_sorted_linked_list.py"]
+removed_exact_duplicates: 0

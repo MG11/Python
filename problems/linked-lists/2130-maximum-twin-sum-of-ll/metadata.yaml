@@ -1,0 +1,12 @@
+id: 2130
+title: "Maximum Twin Sum Of Ll"
+slug: "maximum-twin-sum-of-ll"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/2130_maximum_twin_sum_of_ll.py"]
+removed_exact_duplicates: 0

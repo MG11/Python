@@ -1,0 +1,12 @@
+id: 105
+title: "Construct Tree From Traversals"
+slug: "construct-tree-from-traversals"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0105_construct_tree_from_traversals.py"]
+removed_exact_duplicates: 0

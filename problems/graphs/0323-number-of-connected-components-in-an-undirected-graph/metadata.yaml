@@ -1,0 +1,12 @@
+id: 323
+title: "Number Of Connected Components In An Undirected Graph"
+slug: "number-of-connected-components-in-an-undirected-graph"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph"
+original_paths: ["323-number-of-connected-components-in-an-undirected-graph/README.md", "323-number-of-connected-components-in-an-undirected-graph/number-of-connected-components-in-an-undirected-graph.py", "leetcode/LC/graph/union_find/0323_number_of_connected_components_in_graph.py"]
+removed_exact_duplicates: 0

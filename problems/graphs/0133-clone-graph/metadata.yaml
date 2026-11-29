@@ -1,0 +1,12 @@
+id: 133
+title: "Clone Graph"
+slug: "clone-graph"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/clone-graph"
+original_paths: ["133-clone-graph/README.md", "133-clone-graph/clone-graph.py", "leetcode/LC/graph/bfs/0133_clone_graph.py"]
+removed_exact_duplicates: 0

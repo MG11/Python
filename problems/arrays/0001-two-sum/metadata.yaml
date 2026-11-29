@@ -1,0 +1,12 @@
+id: 1
+title: "Two Sum"
+slug: "two-sum"
+difficulty: "Easy"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/two-sum"
+original_paths: ["1-two-sum/README.md", "1-two-sum/two-sum.py", "leetcode/LC/_c++code/array/0001_two_sum.cpp", "leetcode/LC/array/0001_two_sum.py", "leetcode/LC/array/1-two-sum/README.md", "leetcode/LC/array/1-two-sum/two-sum.py", "topFrequent/1-two-sum/README.md", "topFrequent/1-two-sum/two-sum.py"]
+removed_exact_duplicates: 3

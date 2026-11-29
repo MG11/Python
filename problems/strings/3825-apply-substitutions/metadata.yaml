@@ -1,0 +1,12 @@
+id: 3825
+title: "Apply Substitutions"
+slug: "apply-substitutions"
+difficulty: "Medium"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/apply-substitutions"
+original_paths: ["3825-apply-substitutions/README.md", "3825-apply-substitutions/apply-substitutions.py"]
+removed_exact_duplicates: 0

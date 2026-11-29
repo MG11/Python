@@ -1,0 +1,12 @@
+id: 253
+title: "Meeting Rooms Ii"
+slug: "meeting-rooms-ii"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps", "intervals"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/heaps/0252_meeting_rooms_2.cpp", "leetcode/LC/heaps/0253_meeting_rooms_2.py", "topFrequent/253_meeting_room_2.py"]
+removed_exact_duplicates: 0

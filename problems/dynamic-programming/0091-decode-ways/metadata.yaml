@@ -1,0 +1,12 @@
+id: 91
+title: "Decode Ways"
+slug: "decode-ways"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/0091_decode_ways.py"]
+removed_exact_duplicates: 0

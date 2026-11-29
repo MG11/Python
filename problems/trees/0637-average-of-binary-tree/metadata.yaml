@@ -1,0 +1,12 @@
+id: 637
+title: "Average Of Binary Tree"
+slug: "average-of-binary-tree"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0637_average_of_binary_tree.cpp"]
+removed_exact_duplicates: 0

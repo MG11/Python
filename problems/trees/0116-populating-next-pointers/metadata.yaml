@@ -1,0 +1,12 @@
+id: 116
+title: "Populating Next Pointers"
+slug: "populating-next-pointers"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0116_populating_next_pointers.py"]
+removed_exact_duplicates: 0

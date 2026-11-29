@@ -1,0 +1,12 @@
+id: 987
+title: "Vertical Order Traversal"
+slug: "vertical-order-traversal"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0987_vertical_order_traversal.py"]
+removed_exact_duplicates: 0

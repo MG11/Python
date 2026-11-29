@@ -1,0 +1,12 @@
+id: 17
+title: "Letter Combination Of Phone Number"
+slug: "letter-combination-of-phone-number"
+difficulty: "Unknown"
+primary_topic: "backtracking"
+topics: ["backtracking"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/Recursion/0017_letter_combination_of_phone_number.py"]
+removed_exact_duplicates: 0

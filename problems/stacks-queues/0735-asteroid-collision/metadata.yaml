@@ -1,0 +1,12 @@
+id: 735
+title: "Asteroid Collision"
+slug: "asteroid-collision"
+difficulty: "Medium"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/asteroid-collision"
+original_paths: ["735-asteroid-collision/README.md", "735-asteroid-collision/asteroid-collision.py", "Salesfoce/735_asteroid_collission.py"]
+removed_exact_duplicates: 0

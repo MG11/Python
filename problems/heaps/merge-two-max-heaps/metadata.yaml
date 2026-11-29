@@ -1,0 +1,12 @@
+id: null
+title: "Merge Two Max Heaps"
+slug: "merge-two-max-heaps"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/merge_two_max_heaps.py"]
+removed_exact_duplicates: 0

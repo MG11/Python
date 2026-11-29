@@ -1,0 +1,12 @@
+id: 215
+title: "Kth Largest Element"
+slug: "kth-largest-element"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/0215_kth_largest_element.cpp"]
+removed_exact_duplicates: 0

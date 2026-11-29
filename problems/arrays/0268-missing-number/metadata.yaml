@@ -1,0 +1,12 @@
+id: 268
+title: "Missing Number"
+slug: "missing-number"
+difficulty: "Easy"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/missing-number"
+original_paths: ["268-missing-number/README.md", "268-missing-number/missing-number.py", "leetcode/LC/array/0268_missing_number.cpp", "leetcode/LC/array/268-missing-number/README.md", "leetcode/LC/array/268-missing-number/missing-number.py"]
+removed_exact_duplicates: 0

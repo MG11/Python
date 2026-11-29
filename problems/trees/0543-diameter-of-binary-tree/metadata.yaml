@@ -1,0 +1,12 @@
+id: 543
+title: "Diameter Of Binary Tree"
+slug: "diameter-of-binary-tree"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0543_diameter_of_binary_tree.cpp"]
+removed_exact_duplicates: 0

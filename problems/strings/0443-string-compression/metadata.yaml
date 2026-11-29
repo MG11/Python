@@ -1,0 +1,12 @@
+id: 443
+title: "String Compression"
+slug: "string-compression"
+difficulty: "Medium"
+primary_topic: "strings"
+topics: ["strings"]
+companies: ["Salesforce"]
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/string-compression"
+original_paths: ["443-string-compression/README.md", "443-string-compression/string-compression.py", "Salesfoce/443_String_Compression.py", "leetcode/LC/string/0443_string_compression.cpp", "leetcode/LC/string/0443_string_compression.py"]
+removed_exact_duplicates: 0

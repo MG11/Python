@@ -1,0 +1,12 @@
+id: 951
+title: "Flip Equivalent"
+slug: "flip-equivalent"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0951_flip_equivalent.py"]
+removed_exact_duplicates: 0

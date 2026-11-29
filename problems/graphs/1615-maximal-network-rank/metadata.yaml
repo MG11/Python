@@ -1,0 +1,12 @@
+id: 1615
+title: "Maximal Network Rank"
+slug: "maximal-network-rank"
+difficulty: "Unknown"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/graph/1615_maximal_network_rank.py"]
+removed_exact_duplicates: 0
