@@ -1,0 +1,12 @@
+id: 2587
+title: "Design Memory Allocator"
+slug: "design-memory-allocator"
+difficulty: "Medium"
+primary_topic: "design"
+topics: ["design"]
+companies: ["Capital One"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/design-memory-allocator"
+original_paths: ["capitalOne/2587-design-memory-allocator/README.md", "capitalOne/2587-design-memory-allocator/design-memory-allocator.py", "leetcode/LC/design/2587_design_memory_allocator.py"]
+removed_exact_duplicates: 0

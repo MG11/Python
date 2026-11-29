@@ -1,0 +1,12 @@
+id: 2551
+title: "Put Marbles In Bags"
+slug: "put-marbles-in-bags"
+difficulty: "Hard"
+primary_topic: "greedy"
+topics: ["greedy"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/put-marbles-in-bags"
+original_paths: ["2681-put-marbles-in-bags/README.md", "2681-put-marbles-in-bags/put-marbles-in-bags.py", "Salesfoce/2551_put_marbles_in_bag.py"]
+removed_exact_duplicates: 0

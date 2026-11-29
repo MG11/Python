@@ -1,0 +1,12 @@
+id: 74
+title: "Search A 2D Matrix"
+slug: "search-a-2d-matrix"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/binarysearch/0074_search_in_sorted_2D_matrix.cpp", "leetcode/LC/array/binary_search/0074_search_insorted_2D_matrix.py"]
+removed_exact_duplicates: 0

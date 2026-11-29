@@ -1,0 +1,12 @@
+id: 54
+title: "Spiral Matrix"
+slug: "spiral-matrix"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0054_spiral_matrix.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 100
+title: "Same Tree"
+slug: "same-tree"
+difficulty: "Easy"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/same-tree"
+original_paths: ["100-same-tree/README.md", "100-same-tree/same-tree.py", "leetcode/LC/tree/0100_same_tree.cpp"]
+removed_exact_duplicates: 0

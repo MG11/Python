@@ -1,0 +1,12 @@
+id: 743
+title: "Network Delay Time"
+slug: "network-delay-time"
+difficulty: "Unknown"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/graph/dijkstra/0743_network_delay_time.py"]
+removed_exact_duplicates: 0

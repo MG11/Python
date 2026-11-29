@@ -1,0 +1,12 @@
+id: 190
+title: "Reverse Bits"
+slug: "reverse-bits"
+difficulty: "Easy"
+primary_topic: "bit-manipulation"
+topics: ["bit-manipulation"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/reverse-bits"
+original_paths: ["190-reverse-bits/README.md", "190-reverse-bits/reverse-bits.py", "leetcode/LC/bits/0190_reverse_bits.py", "leetcode/LC/bits/190-reverse-bits/README.md", "leetcode/LC/bits/190-reverse-bits/reverse-bits.py"]
+removed_exact_duplicates: 0

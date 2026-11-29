@@ -1,0 +1,12 @@
+id: 2328
+title: "Minimize Result By Adding Parentheses To Expression"
+slug: "minimize-result-by-adding-parentheses-to-expression"
+difficulty: "Medium"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues", "arrays"]
+companies: ["Capital One"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression"
+original_paths: ["2328-minimize-result-by-adding-parentheses-to-expression/README.md", "2328-minimize-result-by-adding-parentheses-to-expression/minimize-result-by-adding-parentheses-to-expression.py", "capitalOne/2328-minimize-result-by-adding-parentheses-to-expression/Notes.md", "capitalOne/2328-minimize-result-by-adding-parentheses-to-expression/README.md", "capitalOne/2328-minimize-result-by-adding-parentheses-to-expression/minimize-result-by-adding-parentheses-to-expression.py", "leetcode/LC/array/2328_minimize_result_by_adding_parentheses_to_expression.py"]
+removed_exact_duplicates: 1

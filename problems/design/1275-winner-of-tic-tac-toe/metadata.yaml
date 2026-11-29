@@ -1,0 +1,12 @@
+id: 1275
+title: "Winner Of Tic Tac Toe"
+slug: "winner-of-tic-tac-toe"
+difficulty: "Unknown"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/design/1275_winner_of_tic_tac_toe.py"]
+removed_exact_duplicates: 0

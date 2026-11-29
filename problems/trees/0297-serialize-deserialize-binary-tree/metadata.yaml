@@ -1,0 +1,12 @@
+id: 297
+title: "Serialize Deserialize Binary Tree"
+slug: "serialize-deserialize-binary-tree"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0297_serialize_deserialize_binary_tree.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 242
+title: "Valid Anagram"
+slug: "valid-anagram"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/242_valid_anagram.py"]
+removed_exact_duplicates: 0

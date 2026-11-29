@@ -1,0 +1,12 @@
+id: 221
+title: "Maximal Square"
+slug: "maximal-square"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/maximal-square"
+original_paths: ["221-maximal-square/README.md", "221-maximal-square/maximal-square.py", "leetcode/LC/DP/0221_maximal_square.py"]
+removed_exact_duplicates: 0

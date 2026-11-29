@@ -1,0 +1,12 @@
+id: 139
+title: "Word Break"
+slug: "word-break"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/0139_word_break.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 874
+title: "Backspace String Compare"
+slug: "backspace-string-compare"
+difficulty: "Easy"
+primary_topic: "strings"
+topics: ["strings"]
+companies: ["Agoda"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/backspace-string-compare"
+original_paths: ["Agoda2/874-backspace-string-compare/README.md", "Agoda2/874-backspace-string-compare/backspace-string-compare.py"]
+removed_exact_duplicates: 0

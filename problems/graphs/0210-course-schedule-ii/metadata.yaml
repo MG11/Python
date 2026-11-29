@@ -1,0 +1,12 @@
+id: 210
+title: "Course Schedule Ii"
+slug: "course-schedule-ii"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/course-schedule-ii"
+original_paths: ["210-course-schedule-ii/README.md", "210-course-schedule-ii/course-schedule-ii.py", "leetcode/LC/graph/topological_sorting/0210_course_schedule_2.py"]
+removed_exact_duplicates: 0

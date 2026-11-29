@@ -1,0 +1,12 @@
+id: 252
+title: "Meeting Rooms"
+slug: "meeting-rooms"
+difficulty: "Unknown"
+primary_topic: "intervals"
+topics: ["intervals"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/intervals/0252_mwwting_rooms.py", "topFrequent/252_meeting_room1.py"]
+removed_exact_duplicates: 0

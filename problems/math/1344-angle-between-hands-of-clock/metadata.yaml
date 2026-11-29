@@ -1,0 +1,12 @@
+id: 1344
+title: "Angle Between Hands Of Clock"
+slug: "angle-between-hands-of-clock"
+difficulty: "Unknown"
+primary_topic: "math"
+topics: ["math"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/maths/1344_angle_between_hands_of_clock.py"]
+removed_exact_duplicates: 0

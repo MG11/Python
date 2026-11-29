@@ -1,0 +1,12 @@
+id: 208
+title: "Implement Trie Prefix Tree"
+slug: "implement-trie-prefix-tree"
+difficulty: "Medium"
+primary_topic: "tries"
+topics: ["tries", "trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/implement-trie-prefix-tree"
+original_paths: ["208-implement-trie-prefix-tree/README.md", "208-implement-trie-prefix-tree/implement-trie-prefix-tree.py", "leetcode/LC/tree/trie/0208_implement_trie.py"]
+removed_exact_duplicates: 0

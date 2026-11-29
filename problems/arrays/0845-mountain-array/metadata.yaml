@@ -1,0 +1,12 @@
+id: 845
+title: "Mountain Array"
+slug: "mountain-array"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/array/0845_mountain_array.cpp", "leetcode/LC/array/0845_mountain_array.py"]
+removed_exact_duplicates: 0

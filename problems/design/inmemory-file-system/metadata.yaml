@@ -1,0 +1,12 @@
+id: null
+title: "Inmemory File System"
+slug: "inmemory-file-system"
+difficulty: "Unknown"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/design/inmemory_file_system.py"]
+removed_exact_duplicates: 0

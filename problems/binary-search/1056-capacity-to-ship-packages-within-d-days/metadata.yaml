@@ -1,0 +1,12 @@
+id: 1056
+title: "Capacity To Ship Packages Within D Days"
+slug: "capacity-to-ship-packages-within-d-days"
+difficulty: "Medium"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days"
+original_paths: ["1056-capacity-to-ship-packages-within-d-days/README.md", "1056-capacity-to-ship-packages-within-d-days/capacity-to-ship-packages-within-d-days.py"]
+removed_exact_duplicates: 0

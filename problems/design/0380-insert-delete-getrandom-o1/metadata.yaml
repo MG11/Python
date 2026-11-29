@@ -1,0 +1,12 @@
+id: 380
+title: "Insert Delete Getrandom O1"
+slug: "insert-delete-getrandom-o1"
+difficulty: "Unknown"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/design/0380_delete_insert_random.cpp", "leetcode/LC/design/0380_insert_delete_random.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 2461
+title: "Amount Of Time For Binary Tree To Be Infected"
+slug: "amount-of-time-for-binary-tree-to-be-infected"
+difficulty: "Medium"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected"
+original_paths: ["2461-amount-of-time-for-binary-tree-to-be-infected/README.md", "2461-amount-of-time-for-binary-tree-to-be-infected/amount-of-time-for-binary-tree-to-be-infected.py"]
+removed_exact_duplicates: 0

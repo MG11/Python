@@ -1,0 +1,12 @@
+id: 206
+title: "Reverse Linked List"
+slug: "reverse-linked-list"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0206_reverse_linked_list.py"]
+removed_exact_duplicates: 0

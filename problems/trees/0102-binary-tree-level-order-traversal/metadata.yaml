@@ -1,0 +1,12 @@
+id: 102
+title: "Binary Tree Level Order Traversal"
+slug: "binary-tree-level-order-traversal"
+difficulty: "Medium"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/binary-tree-level-order-traversal"
+original_paths: ["102-binary-tree-level-order-traversal/README.md", "102-binary-tree-level-order-traversal/binary-tree-level-order-traversal.py", "leetcode/LC/_c++code/0102_level_order_traversal.cpp", "leetcode/LC/tree/0102_binary_tree_level_order_traversal.py"]
+removed_exact_duplicates: 0

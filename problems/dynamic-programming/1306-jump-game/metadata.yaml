@@ -1,0 +1,12 @@
+id: 1306
+title: "Jump Game"
+slug: "jump-game"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming", "arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/jump_game.py", "leetcode/LC/array/1306_jump_game.cpp"]
+removed_exact_duplicates: 0

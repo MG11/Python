@@ -1,0 +1,12 @@
+id: 25
+title: "Reverse Nodes In K Group"
+slug: "reverse-nodes-in-k-group"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0025_reverse_nodes_in_k_group.cpp", "leetcode/LC/linkedlist/0025_reverse_nodes_in_k_group.py"]
+removed_exact_duplicates: 0

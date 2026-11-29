@@ -1,0 +1,12 @@
+id: 277
+title: "Celebrity Problem"
+slug: "celebrity-problem"
+difficulty: "Unknown"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/graph/0277_celebrity_problem.py"]
+removed_exact_duplicates: 0

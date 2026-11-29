@@ -1,0 +1,12 @@
+id: 124
+title: "Binary Tree Maximum Path Sum"
+slug: "binary-tree-maximum-path-sum"
+difficulty: "Hard"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/binary-tree-maximum-path-sum"
+original_paths: ["124-binary-tree-maximum-path-sum/README.md", "124-binary-tree-maximum-path-sum/binary-tree-maximum-path-sum.py", "leetcode/LC/tree/0124_binary_tree_max_sum_path.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 350
+title: "Intersection Of Two Arrays"
+slug: "intersection-of-two-arrays"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/array/0350_intersection_of_arrays.cpp", "leetcode/LC/array/0350_intersection_of_array.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 230
+title: "Kth Smallest Element In A Bst"
+slug: "kth-smallest-element-in-a-bst"
+difficulty: "Medium"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/kth-smallest-element-in-a-bst"
+original_paths: ["230-kth-smallest-element-in-a-bst/README.md", "230-kth-smallest-element-in-a-bst/kth-smallest-element-in-a-bst.py", "leetcode/LC/tree/0230_kth_smallest_element.cpp"]
+removed_exact_duplicates: 0

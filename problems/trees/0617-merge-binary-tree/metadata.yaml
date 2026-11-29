@@ -1,0 +1,12 @@
+id: 617
+title: "Merge Binary Tree"
+slug: "merge-binary-tree"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0617_merge_binary_tree.py"]
+removed_exact_duplicates: 0

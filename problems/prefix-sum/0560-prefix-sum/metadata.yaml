@@ -1,0 +1,12 @@
+id: 560
+title: "Prefix Sum"
+slug: "prefix-sum"
+difficulty: "Unknown"
+primary_topic: "prefix-sum"
+topics: ["prefix-sum"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/prefix_sum/0560_prefix_sum.py"]
+removed_exact_duplicates: 0

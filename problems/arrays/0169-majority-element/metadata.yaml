@@ -1,0 +1,12 @@
+id: 169
+title: "Majority Element"
+slug: "majority-element"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0169_majority_element.py"]
+removed_exact_duplicates: 0

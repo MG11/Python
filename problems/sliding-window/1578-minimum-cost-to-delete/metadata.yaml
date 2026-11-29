@@ -1,0 +1,12 @@
+id: 1578
+title: "Minimum Cost To Delete"
+slug: "minimum-cost-to-delete"
+difficulty: "Unknown"
+primary_topic: "sliding-window"
+topics: ["sliding-window"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/sliding_Window/1578_minimum_cost_to_delete.py"]
+removed_exact_duplicates: 0

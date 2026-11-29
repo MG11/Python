@@ -1,0 +1,12 @@
+id: 78
+title: "Subsets"
+slug: "subsets"
+difficulty: "Unknown"
+primary_topic: "backtracking"
+topics: ["backtracking"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/Recursion/0078_subsets.cpp", "leetcode/LC/Recursion/078_subsets.py"]
+removed_exact_duplicates: 0

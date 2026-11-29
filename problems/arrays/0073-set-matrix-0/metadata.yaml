@@ -1,0 +1,12 @@
+id: 73
+title: "Set Matrix 0"
+slug: "set-matrix-0"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0073_set_matrix_0.py"]
+removed_exact_duplicates: 0

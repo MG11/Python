@@ -1,0 +1,12 @@
+id: 904
+title: "Fruit Into Baskets"
+slug: "fruit-into-baskets"
+difficulty: "Medium"
+primary_topic: "sliding-window"
+topics: ["sliding-window"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/fruit-into-baskets"
+original_paths: ["940-fruit-into-baskets/README.md", "940-fruit-into-baskets/fruit-into-baskets.py", "Salesfoce/904_fruit_in_basket.py", "leetcode/LC/array/sliding_Window/904_fruit_into_baskets.py"]
+removed_exact_duplicates: 1

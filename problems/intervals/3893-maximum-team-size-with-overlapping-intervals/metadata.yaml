@@ -1,0 +1,12 @@
+id: 3893
+title: "Maximum Team Size With Overlapping Intervals"
+slug: "maximum-team-size-with-overlapping-intervals"
+difficulty: "Unknown"
+primary_topic: "intervals"
+topics: ["intervals"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["Salesfoce/3893_maximum-team-size-with-overlapping-intervals.py", "leetcode/LC/array/intervals/3893_maximum_team_size_with_overlapping_intervals.py"]
+removed_exact_duplicates: 0

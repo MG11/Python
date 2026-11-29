@@ -1,0 +1,12 @@
+id: 33
+title: "Search In Rotated Array"
+slug: "search-in-rotated-array"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/binary_search/0033_search_in_rotated_array.py"]
+removed_exact_duplicates: 0

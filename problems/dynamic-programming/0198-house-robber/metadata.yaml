@@ -1,0 +1,12 @@
+id: 198
+title: "House Robber"
+slug: "house-robber"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/0198_house_robber.py"]
+removed_exact_duplicates: 0

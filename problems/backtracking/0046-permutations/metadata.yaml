@@ -1,0 +1,12 @@
+id: 46
+title: "Permutations"
+slug: "permutations"
+difficulty: "Unknown"
+primary_topic: "backtracking"
+topics: ["backtracking"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/Recursion/0046_permutations.py"]
+removed_exact_duplicates: 0

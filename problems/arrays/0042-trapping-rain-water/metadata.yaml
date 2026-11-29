@@ -1,0 +1,12 @@
+id: 42
+title: "Trapping Rain Water"
+slug: "trapping-rain-water"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0042_trapping_rain_water.cpp", "topFrequent/42_trapping_rain_water.py"]
+removed_exact_duplicates: 0

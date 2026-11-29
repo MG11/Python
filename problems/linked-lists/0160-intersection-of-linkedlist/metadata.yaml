@@ -1,0 +1,12 @@
+id: 160
+title: "Intersection Of Linkedlist"
+slug: "intersection-of-linkedlist"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0160_intersection_of_linkedlist.py"]
+removed_exact_duplicates: 0

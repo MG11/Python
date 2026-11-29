@@ -1,0 +1,12 @@
+id: 20
+title: "Valid Parentheses"
+slug: "valid-parentheses"
+difficulty: "Easy"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/valid-parentheses"
+original_paths: ["leetcode/LC/stack/0020_valid_parenthesis.py", "topFrequent/20-valid-parentheses/README.md", "topFrequent/20-valid-parentheses/valid-parentheses.py"]
+removed_exact_duplicates: 0

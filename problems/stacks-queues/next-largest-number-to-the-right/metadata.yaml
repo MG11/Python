@@ -1,0 +1,12 @@
+id: null
+title: "Next Largest Number To The Right"
+slug: "next-largest-number-to-the-right"
+difficulty: "Unknown"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/stack/next_largest_number_to_the_right.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 460
+title: "Lfu Cache"
+slug: "lfu-cache"
+difficulty: "Hard"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/lfu-cache"
+original_paths: ["460-lfu-cache/Notes.md", "460-lfu-cache/README.md", "460-lfu-cache/lfu-cache.py"]
+removed_exact_duplicates: 0

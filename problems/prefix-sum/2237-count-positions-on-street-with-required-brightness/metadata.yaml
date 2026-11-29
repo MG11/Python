@@ -1,0 +1,12 @@
+id: 2237
+title: "Count Positions On Street With Required Brightness"
+slug: "count-positions-on-street-with-required-brightness"
+difficulty: "Unknown"
+primary_topic: "prefix-sum"
+topics: ["prefix-sum", "trees"]
+companies: ["Capital One"]
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["capitalOne/2237. Count Positions on Street With Required Brightness.py"]
+removed_exact_duplicates: 0

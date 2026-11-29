@@ -1,0 +1,12 @@
+id: 438
+title: "Find Anagrams"
+slug: "find-anagrams"
+difficulty: "Unknown"
+primary_topic: "sliding-window"
+topics: ["sliding-window"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/sliding_Window/0438_find_anagrams.py"]
+removed_exact_duplicates: 0

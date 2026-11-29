@@ -1,0 +1,12 @@
+id: 353
+title: "Snake Game"
+slug: "snake-game"
+difficulty: "Unknown"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/design/353_snake_game.py"]
+removed_exact_duplicates: 0

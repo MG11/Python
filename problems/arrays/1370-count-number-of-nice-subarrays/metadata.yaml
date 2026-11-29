@@ -1,0 +1,12 @@
+id: 1370
+title: "Count Number Of Nice Subarrays"
+slug: "count-number-of-nice-subarrays"
+difficulty: "Medium"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: ["Salesforce"]
+collections: []
+languages: []
+problem_url: "https://leetcode.com/problems/count-number-of-nice-subarrays"
+original_paths: ["Salesfoce/1370-count-number-of-nice-subarrays/README.md"]
+removed_exact_duplicates: 0

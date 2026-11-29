@@ -1,0 +1,12 @@
+id: 426
+title: "Convert Bst To Ddl"
+slug: "convert-bst-to-ddl"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0426_convert_bst_to_ddl.cpp"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 875
+title: "Koko Eating Bananas"
+slug: "koko-eating-bananas"
+difficulty: "Medium"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: ["Agoda"]
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/koko-eating-bananas"
+original_paths: ["907-koko-eating-bananas/README.md", "907-koko-eating-bananas/koko-eating-bananas.py", "Agoda2/907-koko-eating-bananas/README.md", "Agoda2/907-koko-eating-bananas/koko-eating-bananas.py", "leetcode/LC/array/binary_search/0875_koko_eating_bananas.py", "leetcode/LC/array/binary_search/907-koko-eating-bananas/README.md", "leetcode/LC/array/binary_search/907-koko-eating-bananas/koko-eating-bananas.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 53
+title: "Maximum Subarray"
+slug: "maximum-subarray"
+difficulty: "Medium"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: "https://leetcode.com/problems/maximum-subarray"
+original_paths: ["53-maximum-subarray/README.md", "53-maximum-subarray/maximum-subarray.py", "leetcode/LC/array/0053_IMP_maxsum_subarray.cpp", "leetcode/LC/array/0053_maxsum_subarray.py"]
+removed_exact_duplicates: 0

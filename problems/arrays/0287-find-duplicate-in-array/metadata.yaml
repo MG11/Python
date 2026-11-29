@@ -1,0 +1,12 @@
+id: 287
+title: "Find Duplicate In Array"
+slug: "find-duplicate-in-array"
+difficulty: "Unknown"
+primary_topic: "arrays"
+topics: ["arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/0287_find_duplicate_in_array.py"]
+removed_exact_duplicates: 0

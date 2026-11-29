@@ -1,0 +1,12 @@
+id: 1647
+title: "Minimum Deletions To Make Character Frequencies Unique"
+slug: "minimum-deletions-to-make-character-frequencies-unique"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/_c++code/string/1647_minimumdeletionsforunique.cpp", "leetcode/LC/string/1647_minimum_deletetions_for_unique.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 979
+title: "Distribute Coins"
+slug: "distribute-coins"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0979_distribute_coins.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 14
+title: "Longest Common Substring"
+slug: "longest-common-substring"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/string/0014_longest_common_substring.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 2169
+title: "Simple Bank System"
+slug: "simple-bank-system"
+difficulty: "Medium"
+primary_topic: "design"
+topics: ["design"]
+companies: ["Capital One"]
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/simple-bank-system"
+original_paths: ["capitalOne/2169-simple-bank-system/Notes.md", "capitalOne/2169-simple-bank-system/README.md", "capitalOne/2169-simple-bank-system/simple-bank-system.py", "leetcode/LC/design/2169_simple_bank_system.py", "topFrequent/2169-simple-bank-system/README.md", "topFrequent/2169-simple-bank-system/simple-bank-system.py"]
+removed_exact_duplicates: 2

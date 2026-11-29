@@ -1,0 +1,12 @@
+id: 98
+title: "Validate Bst"
+slug: "validate-bst"
+difficulty: "Unknown"
+primary_topic: "trees"
+topics: ["trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/tree/0098_validate_bst.py"]
+removed_exact_duplicates: 0

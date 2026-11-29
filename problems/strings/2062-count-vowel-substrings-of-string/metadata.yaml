@@ -1,0 +1,12 @@
+id: 2062
+title: "Count Vowel Substrings Of String"
+slug: "count-vowel-substrings-of-string"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: ["Salesforce"]
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["Salesfoce/2062_Count Vowel_Substrings_of_String.py", "leetcode/LC/string/2062_count_vowel_substrings_of_string.py"]
+removed_exact_duplicates: 0

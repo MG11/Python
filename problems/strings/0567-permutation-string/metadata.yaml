@@ -1,0 +1,12 @@
+id: 567
+title: "Permutation String"
+slug: "permutation-string"
+difficulty: "Unknown"
+primary_topic: "strings"
+topics: ["strings"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/string/0567_permutation_string.py"]
+removed_exact_duplicates: 0

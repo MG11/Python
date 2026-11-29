@@ -1,0 +1,12 @@
+id: 146
+title: "Lru Cache"
+slug: "lru-cache"
+difficulty: "Medium"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: ["Top Frequent"]
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/lru-cache"
+original_paths: ["leetcode/LC/design/0146_lru_cache.py", "leetcode/LC/design/lru_cache.py", "topFrequent/146-lru-cache/README.md", "topFrequent/146-lru-cache/lru-cache.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 518
+title: "Coin Change Ii"
+slug: "coin-change-ii"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/coin-change-ii"
+original_paths: ["518-coin-change-ii/README.md", "518-coin-change-ii/coin-change-ii.py", "leetcode/LC/DP/unbounded_knapsack/518_coin_change_2.py"]
+removed_exact_duplicates: 0

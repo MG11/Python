@@ -1,0 +1,12 @@
+id: 261
+title: "Graph Valid Tree"
+slug: "graph-valid-tree"
+difficulty: "Medium"
+primary_topic: "graphs"
+topics: ["graphs", "trees"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/graph-valid-tree"
+original_paths: ["261-graph-valid-tree/README.md", "261-graph-valid-tree/graph-valid-tree.py", "leetcode/LC/graph/union_find/0261_validate_graph_is_tree.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 1167
+title: "Minimum Cost To Connect Sticks"
+slug: "minimum-cost-to-connect-sticks"
+difficulty: "Unknown"
+primary_topic: "heaps"
+topics: ["heaps"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/heaps/1167_minimum_cost_to_connect_sticks.py"]
+removed_exact_duplicates: 0

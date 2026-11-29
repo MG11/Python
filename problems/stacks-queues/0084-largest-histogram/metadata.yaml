@@ -1,0 +1,12 @@
+id: 84
+title: "Largest Histogram"
+slug: "largest-histogram"
+difficulty: "Unknown"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/stack/0084_largest_histogram.cpp", "leetcode/LC/stack/0084_largest_histogram.py"]
+removed_exact_duplicates: 0

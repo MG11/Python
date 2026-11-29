@@ -1,0 +1,12 @@
+id: 901
+title: "Stock Span"
+slug: "stock-span"
+difficulty: "Unknown"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/stack/0901_stock_span.cpp"]
+removed_exact_duplicates: 0

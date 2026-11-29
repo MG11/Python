@@ -1,0 +1,12 @@
+id: 359
+title: "Rate Limiter"
+slug: "rate-limiter"
+difficulty: "Unknown"
+primary_topic: "design"
+topics: ["design"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/design/0359_rate_limitor.cpp", "leetcode/LC/design/0359_rate_limitor.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 134
+title: "Gas Station"
+slug: "gas-station"
+difficulty: "Unknown"
+primary_topic: "greedy"
+topics: ["greedy"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/greedy/0134_gas_station.py"]
+removed_exact_duplicates: 0

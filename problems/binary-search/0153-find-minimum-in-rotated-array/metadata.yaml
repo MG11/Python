@@ -1,0 +1,12 @@
+id: 153
+title: "Find Minimum In Rotated Array"
+slug: "find-minimum-in-rotated-array"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/binary_search/0153_find_minimum_in_rotated_array.py"]
+removed_exact_duplicates: 0

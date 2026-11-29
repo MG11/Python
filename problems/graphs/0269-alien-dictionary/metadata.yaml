@@ -1,0 +1,12 @@
+id: 269
+title: "Alien Dictionary"
+slug: "alien-dictionary"
+difficulty: "Hard"
+primary_topic: "graphs"
+topics: ["graphs"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/alien-dictionary"
+original_paths: ["269-alien-dictionary/README.md", "269-alien-dictionary/alien-dictionary.py", "leetcode/LC/graph/topological_sorting/0269_alien_dictionary.py"]
+removed_exact_duplicates: 0

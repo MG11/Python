@@ -1,0 +1,12 @@
+id: 0
+title: "Knapsack"
+slug: "knapsack"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/knapsack/0_1_knapsack.py"]
+removed_exact_duplicates: 0

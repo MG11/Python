@@ -1,0 +1,12 @@
+id: 39
+title: "Combination Sum"
+slug: "combination-sum"
+difficulty: "Medium"
+primary_topic: "arrays"
+topics: ["backtracking", "arrays"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/combination-sum"
+original_paths: ["39-combination-sum/README.md", "39-combination-sum/combination-sum.py", "leetcode/LC/Recursion/0039_combination_sum.py"]
+removed_exact_duplicates: 0

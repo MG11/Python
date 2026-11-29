@@ -1,0 +1,12 @@
+id: 79
+title: "Word Search"
+slug: "word-search"
+difficulty: "Unknown"
+primary_topic: "backtracking"
+topics: ["backtracking"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/Recursion/0079_word_search.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 22
+title: "Generate Parenthesis"
+slug: "generate-parenthesis"
+difficulty: "Unknown"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/DP/0022_generate_parenthesis.cpp", "leetcode/LC/DP/0022_generate_parenthesis.py"]
+removed_exact_duplicates: 0

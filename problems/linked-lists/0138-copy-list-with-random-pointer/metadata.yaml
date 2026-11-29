@@ -1,0 +1,12 @@
+id: 138
+title: "Copy List With Random Pointer"
+slug: "copy-list-with-random-pointer"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0138_copy_list_with_random_pointer.py"]
+removed_exact_duplicates: 0

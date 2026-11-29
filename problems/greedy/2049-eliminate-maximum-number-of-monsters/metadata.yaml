@@ -1,0 +1,12 @@
+id: 2049
+title: "Eliminate Maximum Number Of Monsters"
+slug: "eliminate-maximum-number-of-monsters"
+difficulty: "Medium"
+primary_topic: "greedy"
+topics: ["greedy"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/eliminate-maximum-number-of-monsters"
+original_paths: ["2049-eliminate-maximum-number-of-monsters/README.md", "2049-eliminate-maximum-number-of-monsters/eliminate-maximum-number-of-monsters.py", "leetcode/LC/greedy/2049-eliminate-maximum-number-of-monsters/README.md", "leetcode/LC/greedy/2049-eliminate-maximum-number-of-monsters/eliminate-maximum-number-of-monsters.py"]
+removed_exact_duplicates: 0

@@ -1,0 +1,12 @@
+id: 34
+title: "First And Last Index Insorted Array"
+slug: "first-and-last-index-insorted-array"
+difficulty: "Unknown"
+primary_topic: "binary-search"
+topics: ["binary-search"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/array/binary_search/0034_first_and_last_index_insorted_array.py"]
+removed_exact_duplicates: 0

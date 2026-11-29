@@ -1,0 +1,12 @@
+id: 338
+title: "Counting Bits"
+slug: "counting-bits"
+difficulty: "Easy"
+primary_topic: "bit-manipulation"
+topics: ["bit-manipulation"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/counting-bits"
+original_paths: ["338-counting-bits/README.md", "338-counting-bits/counting-bits.py", "leetcode/LC/bits/338-counting-bits/README.md", "leetcode/LC/bits/338-counting-bits/counting-bits.py", "leetcode/LC/bits/338_counting_bits.py"]
+removed_exact_duplicates: 1

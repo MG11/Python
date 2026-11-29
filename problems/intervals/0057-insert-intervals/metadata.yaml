@@ -1,0 +1,12 @@
+id: 57
+title: "Insert Intervals"
+slug: "insert-intervals"
+difficulty: "Unknown"
+primary_topic: "intervals"
+topics: ["intervals"]
+companies: []
+collections: []
+languages: ["C++"]
+problem_url: null
+original_paths: ["leetcode/LC/array/intervals/0057_insert_intervals.cpp"]
+removed_exact_duplicates: 0

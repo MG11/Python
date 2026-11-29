@@ -1,0 +1,12 @@
+id: 21
+title: "Merged Sorted Lists"
+slug: "merged-sorted-lists"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0021_merged_sorted_lists.py"]
+removed_exact_duplicates: 0

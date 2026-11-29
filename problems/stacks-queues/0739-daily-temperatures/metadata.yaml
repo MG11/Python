@@ -1,0 +1,12 @@
+id: 739
+title: "Daily Temperatures"
+slug: "daily-temperatures"
+difficulty: "Medium"
+primary_topic: "stacks-queues"
+topics: ["stacks-queues"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/daily-temperatures"
+original_paths: ["739-daily-temperatures/README.md", "739-daily-temperatures/daily-temperatures.py"]
+removed_exact_duplicates: 0

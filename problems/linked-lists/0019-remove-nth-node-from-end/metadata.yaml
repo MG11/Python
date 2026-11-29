@@ -1,0 +1,12 @@
+id: 19
+title: "Remove Nth Node From End"
+slug: "remove-nth-node-from-end"
+difficulty: "Unknown"
+primary_topic: "linked-lists"
+topics: ["linked-lists"]
+companies: []
+collections: []
+languages: ["C++", "Python"]
+problem_url: null
+original_paths: ["leetcode/LC/linkedlist/0019_remove_nth_node_from_end.cpp", "leetcode/LC/linkedlist/0019_remove_nth_node_from_end.py"]
+removed_exact_duplicates: 0

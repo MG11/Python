@@ -1,0 +1,12 @@
+id: 300
+title: "Longest Increasing Subsequence"
+slug: "longest-increasing-subsequence"
+difficulty: "Medium"
+primary_topic: "dynamic-programming"
+topics: ["dynamic-programming"]
+companies: []
+collections: []
+languages: ["Python"]
+problem_url: "https://leetcode.com/problems/longest-increasing-subsequence"
+original_paths: ["300-longest-increasing-subsequence/README.md", "300-longest-increasing-subsequence/longest-increasing-subsequence.py", "leetcode/LC/DP/LCS/0300_longest_increasing_subsequence.py"]
+removed_exact_duplicates: 0
