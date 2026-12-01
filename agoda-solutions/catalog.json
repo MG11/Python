@@ -1,0 +1,286 @@
+{
+  "3": {
+    "contract": "Return the length of the longest contiguous substring with no repeated character; a subsequence does not count.",
+    "constraints": "0 <= len(s) <= 100000; English letters, digits, symbols, and spaces.",
+    "method": "lengthOfLongestSubstring",
+    "approach": "Advance a sliding-window boundary past the previous occurrence of a duplicate. Occurrences outside the current window must not move the boundary backwards.",
+    "complexity": "O(n) time; O(min(n, alphabet size)) auxiliary space.",
+    "cases": [[["abcabcbb"], 3], [["pwwkew"], 3], [[""], 0], [["abba"], 2]]
+  },
+  "15": {
+    "contract": "Return every distinct value triplet totaling zero, using three different array positions. Triplet order and result order are irrelevant.",
+    "constraints": "3 <= len(nums) <= 3000; -100000 <= nums[i] <= 100000.",
+    "method": "threeSum",
+    "approach": "Sort a copy, fix one distinct first value, and scan remaining pairs with two pointers. Skip duplicate pair values after a match.",
+    "complexity": "O(n^2) time; O(n) auxiliary space for the sorted copy, excluding output.",
+    "comparison": "triplets",
+    "cases": [[[[-1,0,1,2,-1,-4]], [[-1,-1,2],[-1,0,1]]], [[[0,0,0,0]], [[0,0,0]]], [[[0,1,1]], []]]
+  },
+  "20": {
+    "contract": "Decide whether a bracket-only string closes each opener with the correct type and proper nesting.",
+    "constraints": "1 <= len(s) <= 10000; characters are ()[]{} only.",
+    "method": "isValid",
+    "approach": "Use a stack: pop a matching opener for a closer, otherwise retain the unmatched character. Valid input leaves an empty stack.",
+    "complexity": "O(n) time; O(n) auxiliary space.",
+    "cases": [[["()[]{}"], true], [["([])"], true], [["([)]"], false], [["]"], false]]
+  },
+  "1011": {
+    "contract": "Find the smallest ship capacity that delivers every package within days days, preserving input order and not splitting packages.",
+    "constraints": "1 <= days <= len(weights) <= 50000; weights are between 1 and 500.",
+    "method": "shipWithinDays",
+    "approach": "Binary-search capacity between the maximum package and total weight. A greedy ordered packing pass counts required days; feasibility is monotone.",
+    "complexity": "O(n log(sum(weights))) time; O(1) auxiliary space.",
+    "cases": [[[[1,2,3,4,5,6,7,8,9,10],5], 15], [[ [3,2,2,4,1,4],3], 6], [[[5,2,4],1], 11], [[[5,2,4],3], 5]]
+  },
+  "121": {
+    "contract": "Return the greatest profit from at most one stock purchase followed by a sale on a later day. Return zero if no profitable trade exists.",
+    "constraints": "1 <= len(prices) <= 100000; 0 <= prices[i] <= 10000.",
+    "method": "maxProfit",
+    "approach": "Remember the lowest earlier price and the best profit from selling at each current price.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[[7,1,5,3,6,4]], 5], [[[7,6,4,3,1]], 0], [[[0]], 0]]
+  },
+  "198": {
+    "contract": "Choose non-adjacent positions of a nonnegative array to maximize their total value.",
+    "constraints": "1 <= len(nums) <= 100; 0 <= nums[i] <= 400.",
+    "method": "rob",
+    "approach": "Memoize the best suffix value, comparing taking the current house with skipping it.",
+    "complexity": "O(n) time; O(n) memoization and recursion space.",
+    "cases": [[[[1,2,3,1]], 4], [[[2,7,9,3,1]], 12], [[[4,1,1,4]], 8], [[[0]], 0]]
+  },
+  "3178": {
+    "contract": "Children are numbered 0 through n-1. A ball starts at 0, moves one position each second, and reverses at the endpoints. Return its holder after k seconds.",
+    "constraints": "2 <= n <= 50; 1 <= k <= 50. Same movement problem as Pass the Pillow, but with zero-based output.",
+    "method": "numberOfChild",
+    "approach": "Each full traversal lasts n-1 seconds. Divide k into full traversals and an offset, then reflect the offset on odd traversals.",
+    "complexity": "O(1) time and auxiliary space.",
+    "cases": [[[3,5], 1], [[5,6], 2], [[4,2], 2], [[2,50], 0]]
+  },
+  "394": {
+    "contract": "Expand a valid encoding with nested k[...] repetitions and plain lowercase letters. Digits are repetition counts, not output characters.",
+    "constraints": "1 <= encoded length <= 30; counts 1..300; decoded length <= 100000; balanced brackets and valid syntax are guaranteed.",
+    "method": "decodeString",
+    "approach": "Push characters; at each closing bracket, recover the segment and multi-digit count, then push its expansion.",
+    "complexity": "O(L + D*M) time in the worst case, where L is input length, D nesting depth, and M decoded length; O(L+M) space.",
+    "cases": [[["3[a]2[bc]"], "aaabcbc"], [["3[a2[c]]"], "accaccacc"], [["2[abc]3[cd]ef"], "abcabccdcdcdef"], [["10[a]"], "aaaaaaaaaa"]]
+  },
+  "63": {
+    "contract": "Count paths from the top-left to bottom-right of a binary obstacle grid, moving only right or down and never entering a 1 cell.",
+    "constraints": "1 <= rows, columns <= 100; cells are 0 or 1; the answer is at most 2000000000.",
+    "method": "uniquePathsWithObstacles",
+    "approach": "Maintain one DP row. Free cells combine counts from above and left; obstacles reset the count to zero.",
+    "complexity": "O(rows*columns) time; O(columns) auxiliary space.",
+    "cases": [[[[[0,0,0],[0,1,0],[0,0,0]]], 2], [[[[0,1],[0,0]]], 1], [[[[1]]], 0], [[[[0]]], 1]]
+  },
+  "1200": {
+    "contract": "Find all ascending pairs of distinct array values with the smallest absolute difference. Return pairs in lexicographically ascending order.",
+    "constraints": "2 <= len(arr) <= 100000; distinct integers in [-1000000,1000000].",
+    "method": "minimumAbsDifference",
+    "approach": "Sort, find the minimum adjacent gap, and collect every adjacent pair with that gap.",
+    "complexity": "O(n log n) time; O(n) auxiliary space for the sorted copy, excluding output.",
+    "cases": [[[[4,2,1,3]], [[1,2],[2,3],[3,4]]], [[[1,3,6,10,15]], [[1,3]]], [[[-4,-1,2]], [[-4,-1],[-1,2]]]]
+  },
+  "739": {
+    "contract": "For every day's temperature, return how many days until a strictly warmer day; use zero if none exists.",
+    "constraints": "1 <= len(temperatures) <= 100000; temperatures 30..100.",
+    "method": "dailyTemperatures",
+    "approach": "Keep unresolved indices in a decreasing-temperature stack. A warmer day resolves all smaller temperatures on the top.",
+    "complexity": "O(n) time; O(n) auxiliary space, excluding output.",
+    "cases": [[[[73,74,75,71,69,72,76,73]], [1,1,4,2,1,1,0,0]], [[[30,40,50,60]], [1,1,1,0]], [[[50,50]], [0,0]]]
+  },
+  "713": {
+    "contract": "Count nonempty contiguous subarrays whose product is strictly smaller than k.",
+    "constraints": "1 <= len(nums) <= 30000; 1 <= nums[i] <= 1000; 0 <= k <= 1000000.",
+    "method": "numSubarrayProductLessThanK",
+    "approach": "Positive inputs make a sliding window valid: shrink while its product reaches k, then count every suffix ending at the current index. No product qualifies when k <= 1.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[[10,5,2,6],100], 8], [[[1,2,3],0], 0], [[[1,1,1],1], 0], [[[1,1,1],2], 6], [[[1000],2], 0]]
+  },
+  "844": {
+    "contract": "Compare the final texts produced by two strings where # deletes the previous character, and deletion on empty text does nothing.",
+    "constraints": "1 <= len(s), len(t) <= 200; lowercase letters and # only. Follow-up: linear time and constant space.",
+    "method": "backspaceCompare",
+    "approach": "Scan each string backwards using a skip count, yield surviving characters, and compare the two streams including unequal-length endings.",
+    "complexity": "O(len(s)+len(t)) time; O(1) auxiliary space.",
+    "cases": [[["ab#c","ad#c"], true], [["ab##","c#d#"], true], [["a#c","b"], false], [["###","a##"], true]]
+  },
+  "724": {
+    "contract": "Return the leftmost index whose strictly-left sum equals its strictly-right sum; return -1 when none exists. Missing edge-side elements sum to zero.",
+    "constraints": "1 <= len(nums) <= 10000; values in [-1000,1000]. Equivalent to Find the Middle Index in Array.",
+    "method": "pivotIndex",
+    "approach": "Compute the total once, then test leftSum == total-leftSum-currentValue in a left-to-right scan.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[[1,7,3,6,5,6]], 3], [[[1,2,3]], -1], [[[2,1,-1]], 0], [[[0,0,0]], 0]]
+  },
+  "1921": {
+    "contract": "Monsters approach with distance dist[i] and speed speed[i]. Shoot one at integer minutes starting at zero. Arrival at the same instant as a shot loses before the shot. Return the maximum kills.",
+    "constraints": "1 <= n <= 100000; equally sized arrays; distance and speed both 1..100000.",
+    "method": "eliminateMaximum",
+    "approach": "Sort arrival times and shoot earliest arrivals first. The ith shot succeeds only if that arrival time is strictly greater than i.",
+    "complexity": "O(n log n) time; O(n) auxiliary space.",
+    "cases": [[[[1,3,4],[1,1,1]], 3], [[[1,1,2,3],[1,1,1,1]], 1], [[[3,2,4],[5,3,2]], 1], [[[1,2],[1,2]], 1]]
+  },
+  "300": {
+    "contract": "Return the maximum length of a strictly increasing subsequence, which may skip elements but preserves their order.",
+    "constraints": "1 <= len(nums) <= 2500; values in [-10000,10000]. Follow-up: O(n log n) time.",
+    "method": "lengthOfLIS",
+    "approach": "The user's DP finds the best increasing subsequence starting at each position by checking later larger elements.",
+    "complexity": "O(n^2) time; O(n) auxiliary space.",
+    "cases": [[[[10,9,2,5,3,7,101,18]], 4], [[[0,1,0,3,2,3]], 4], [[[7,7,7]], 1]]
+  },
+  "726": {
+    "contract": "Count element names in a valid chemical formula with concatenation, nested parentheses, and optional positive multipliers. Return alphabetically sorted names followed by counts, omitting a count of one.",
+    "constraints": "1 <= formula length <= 1000; ASCII letters, digits and parentheses; valid syntax; final atom counts fit signed 32-bit integers. Element names start uppercase and may continue lowercase.",
+    "method": "countOfAtoms",
+    "approach": "Parse right-to-left. A stack tracks group multipliers, so each atom can immediately add its fully multiplied count without repeatedly merging maps. Parse whole multi-digit counts and multi-letter names.",
+    "complexity": "O(L + A log A) time under bounded element-name comparisons; O(L+A) auxiliary space, where A is the number of distinct atoms.",
+    "cases": [[["H2O"], "H2O"], [["Mg(OH)2"], "H2MgO2"], [["K4(ON(SO3)2)2"], "K4N2O14S4"], [["(He12O)10"], "He120O10"]]
+  },
+  "1048": {
+    "contract": "Return the longest chain of supplied words where each next word inserts exactly one letter into its predecessor without reordering existing letters.",
+    "constraints": "1 <= word count <= 1000; word lengths 1..16; lowercase English letters. A single word is a chain.",
+    "method": "longestStrChain",
+    "approach": "Process words by increasing length. Delete each possible character to look up the best predecessor chain, then retain the best length for the current word.",
+    "complexity": "O(N log N + N*L^2) time, accounting for string slicing and hashing; O(N*L) storage.",
+    "cases": [[[["a","b","ba","bca","bda","bdca"]], 4], [[["xbc","pcxbcf","xb","cxbc","pcxbc"]], 5], [[["abcd","dbqca"]], 1], [[["a","a","ab"]], 2]]
+  },
+  "767": {
+    "contract": "Rearrange all characters so adjacent positions differ. Any valid arrangement is accepted; return an empty string if impossible.",
+    "constraints": "1 <= len(s) <= 500; lowercase English letters.",
+    "method": "reorganizeString",
+    "approach": "Reject when the most frequent character exceeds ceil(n/2). Place character groups in descending frequency into even positions, then odd positions, separating repeats.",
+    "complexity": "O(n + A log A) time; O(n+A) space including output storage. A <= 26, so time is linear in n.",
+    "comparison": "reorganized",
+    "cases": [[["aab"], "aba"], [["aaab"], ""], [["a"], "a"], [["aaabbc"], "valid"], [["vvvlo"], "valid"]]
+  },
+  "70": {
+    "contract": "Count sequences of one-step and two-step moves that climb exactly n stairs.",
+    "constraints": "1 <= n <= 45.",
+    "method": "climbStairs",
+    "approach": "Maintain the previous two counts; the count for the next stair is their sum.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[2], 2], [[3], 3], [[1], 1], [[45], 1836311903]]
+  },
+  "239": {
+    "contract": "Return the maximum value of every consecutive length-k window, in window order.",
+    "constraints": "1 <= len(nums) <= 100000; values in [-10000,10000]; 1 <= k <= len(nums).",
+    "method": "maxSlidingWindow",
+    "approach": "Use a monotone deque of indices: remove smaller trailing candidates and expired leading indices. Its front is the current maximum.",
+    "complexity": "O(n) time; O(k) auxiliary space, excluding output.",
+    "cases": [[[[1,3,-1,-3,5,3,6,7],3], [3,3,5,5,6,7]], [[[1],1], [1]], [[[2,2,2],2], [2,2]], [[[-3,-2,-5],3], [-2]]]
+  },
+  "202": {
+    "contract": "Repeatedly replace a positive integer by the sum of squared decimal digits. Return whether it reaches one rather than entering another cycle.",
+    "constraints": "1 <= n <= 2147483647.",
+    "method": "isHappy",
+    "approach": "The user's C++ uses Floyd's slow/fast cycle detection on the digit-square transformation.",
+    "complexity": "O(log n) initial digit work followed by a bounded-state cycle search for this input domain; O(1) auxiliary space.",
+    "cases": [[[19], true], [[2], false], [[1], true], [[2147483647], false]]
+  },
+  "3787": {
+    "contract": "Return an n-character binary string marking every node that is an endpoint of at least one longest simple path of the tree. Multiple diameter paths may exist.",
+    "constraints": "2 <= n <= 100000; n-1 undirected edges; nodes 0..n-1; a valid tree is guaranteed.",
+    "method": "findSpecialNodes",
+    "approach": "Three BFS traversals find a diameter endpoint pair and distances from both. For any node, its eccentricity is the maximum of these two distances; mark it exactly when that maximum equals the diameter.",
+    "complexity": "O(n) time; O(n) auxiliary space. Iterative BFS avoids recursion failure on a long path.",
+    "cases": [[[3,[[0,1],[1,2]]], "101"], [[7,[[0,1],[1,2],[2,3],[3,4],[3,5],[1,6]]], "1000111"], [[2,[[0,1]]], "11"], [[5,[[0,1],[0,2],[0,3],[0,4]]], "01111"]]
+  },
+  "322": {
+    "contract": "Use unlimited coins of supplied positive denominations to form amount using as few coins as possible. Return -1 if impossible.",
+    "constraints": "1 <= coin types <= 12; each denomination 1..2147483647; 0 <= amount <= 10000.",
+    "method": "coinChange",
+    "approach": "An ascending amount DP updates the minimum count for each denomination, permitting unlimited reuse.",
+    "complexity": "O(coinTypes*amount) time; O(amount) auxiliary space.",
+    "cases": [[[[1,2,5],11], 3], [[[2],3], -1], [[[1],0], 0], [[[2,5],4], 2]]
+  },
+  "560": {
+    "contract": "Count nonempty contiguous subarrays whose sum equals k; values may be negative or zero.",
+    "constraints": "1 <= len(nums) <= 20000; values in [-1000,1000]; k in [-10000000,10000000].",
+    "method": "subarraySum",
+    "approach": "Count prior prefix sums equal to currentSum-k before recording the current prefix. Initialize the empty prefix with frequency one.",
+    "complexity": "O(n) expected time; O(n) auxiliary space.",
+    "cases": [[[[1,1,1],2], 2], [[[1,2,3],3], 2], [[[0,0,0],0], 6], [[[1,-1,0],0], 3]]
+  },
+  "122": {
+    "contract": "Maximize profit with repeated buying and selling while holding at most one share. Transactions on the same day are allowed; there is no fee or cooldown.",
+    "constraints": "1 <= len(prices) <= 30000; prices 0..10000.",
+    "method": "maxProfit",
+    "approach": "Collect every positive day-to-day increase, equivalent to buying and selling each rising segment.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[[7,1,5,3,6,4]], 7], [[[1,2,3,4,5]], 4], [[[7,6,4,3,1]], 0]]
+  },
+  "1209": {
+    "contract": "Repeatedly remove runs of k identical adjacent letters, concatenating the sides after each removal. Return the unique final string.",
+    "constraints": "1 <= len(s) <= 100000; 2 <= k <= 10000; lowercase English letters.",
+    "method": "removeDuplicates",
+    "approach": "Keep a stack of character/count runs. Pop a run at count k; this naturally exposes earlier runs for cascading removals.",
+    "complexity": "O(n) time; O(n) auxiliary space.",
+    "cases": [[["abcd",2], "abcd"], [["deeedbbcccbdaa",3], "aa"], [["pbbcggttciiippooaais",2], "ps"], [["aaaa",2], ""]]
+  },
+  "1331": {
+    "contract": "Replace each value by its smallest possible one-based rank among the array's distinct sorted values. Equal values share a rank; keep original element order.",
+    "constraints": "0 <= len(arr) <= 100000; values in [-1000000000,1000000000].",
+    "method": "arrayRankTransform",
+    "approach": "Sort distinct values, assign ranks in a map, and map the original array.",
+    "complexity": "O(n + U log U) expected time; O(U) auxiliary space, excluding output.",
+    "cases": [[[[40,10,20,30]], [4,1,2,3]], [[[100,100,100]], [1,1,1]], [[[]], []], [[[-10,0,-10]], [1,2,1]]]
+  },
+  "75": {
+    "contract": "Sort a 0/1/2 array in place without calling a library sorting function. Return no value.",
+    "constraints": "1 <= n <= 300; values are 0, 1, or 2. Follow-up: one pass and constant extra space.",
+    "method": "sortColors",
+    "approach": "The user's implementation first moves zeroes left, then twos right, leaving ones in the middle.",
+    "complexity": "O(n) time in two directional passes; O(1) auxiliary space.",
+    "comparison": "inplace",
+    "cases": [[[[2,0,2,1,1,0]], [0,0,1,1,2,2]], [[[2,0,1]], [0,1,2]], [[[2]], [2]], [[[1,1,0,2]], [0,1,1,2]]]
+  },
+  "55": {
+    "contract": "Start at index zero; nums[i] is the maximum forward jump from i. Decide whether the last index is reachable.",
+    "constraints": "1 <= len(nums) <= 10000; 0 <= nums[i] <= 100000.",
+    "method": "canJump",
+    "approach": "Scan backwards and move the target left whenever an earlier position can reach the current target.",
+    "complexity": "O(n) time; O(1) auxiliary space.",
+    "cases": [[[[2,3,1,1,4]], true], [[[3,2,1,0,4]], false], [[[0]], true], [[[0,1]], false]]
+  },
+  "3893": {
+    "contract": "Employees have closed intervals [startTime[i], endTime[i]]. A valid team contains a member overlapping every other member. Return the largest team; teammates need not all overlap each other.",
+    "constraints": "1 <= n <= 100000; arrays have equal length; 0 <= startTime[i] <= endTime[i] <= 1000000000. Sharing an endpoint counts as overlap.",
+    "method": "maximumTeamSize",
+    "approach": "For each candidate center [s,e], count starts <= e minus ends < s using binary searches on sorted endpoint arrays. This counts every interval overlapping the center, including itself.",
+    "complexity": "O(n log n) time; O(n) auxiliary space.",
+    "cases": [[[[1,2,3],[4,5,6]], 3], [[[2,5,8],[3,7,9]], 1], [[[3,4,6],[8,5,7]], 3], [[[1,2],[2,3]], 2], [[[0],[0]], 1]]
+  },
+  "875": {
+    "contract": "Choose the smallest positive integer eating rate to finish all banana piles within h hours. Each hour operates on only one pile, even if that pile finishes early.",
+    "constraints": "1 <= pile count <= 10000; pile count <= h <= 1000000000; pile sizes 1..1000000000.",
+    "method": "minEatingSpeed",
+    "approach": "Binary-search speed between one and the largest pile. Feasibility sums the per-pile ceiling of size divided by speed.",
+    "complexity": "O(n log(max(piles))) time; O(1) auxiliary space.",
+    "cases": [[[[3,6,7,11],8], 4], [[[30,11,23,4,20],5], 30], [[[30,11,23,4,20],6], 23], [[[1000000000],1000000000], 1]]
+  },
+  "78": {
+    "contract": "Return every subset of distinct input integers, including the empty subset. No duplicates; result order is irrelevant.",
+    "constraints": "1 <= n <= 10; values in [-10,10]; all input values differ.",
+    "method": "subsets",
+    "approach": "The active C++ Solution uses backtracking: record the current subset, choose each remaining index, recurse, and undo the choice.",
+    "complexity": "O(n*2^n) time and output space; O(n) recursion/current-subset auxiliary space.",
+    "comparison": "subsets",
+    "cases": [[[[1,2,3]], [[],[1],[2],[3],[1,2],[1,3],[2,3],[1,2,3]]], [[[0]], [[],[0]]]]
+  },
+  "408": {
+    "contract": "Check whether abbr describes word using literal letters and positive decimal lengths for skipped nonempty segments. Numeric runs must have no leading zero; the whole word must be consumed.",
+    "constraints": "1 <= word length <= 20; 1 <= abbreviation length <= 10; lowercase ASCII letters and digits; numbers fit signed 32-bit integers.",
+    "method": "validWordAbbreviation",
+    "approach": "Parse each numeric run as one skip, rejecting leading zeroes and overshoots; otherwise compare the literal with the current word character.",
+    "complexity": "O(len(abbr)) time; O(1) auxiliary space.",
+    "cases": [[["internationalization","i12iz4n"], true], [["apple","a2e"], false], [["apple","5"], true], [["apple","a04"], false], [["a","2147483647"], false], [["apple","a0pple"], false]]
+  },
+  "697": {
+    "contract": "The array's degree is its greatest value frequency. Return the shortest contiguous subarray with that same degree.",
+    "constraints": "1 <= n <= 50000; integers 0..49999.",
+    "method": "findShortestSubArray",
+    "approach": "For each value, track frequency and first/last indices. Among values with maximum frequency, minimize the inclusive span.",
+    "complexity": "O(n) expected time; O(U) auxiliary space for U distinct values.",
+    "cases": [[[[1,2,2,3,1]], 2], [[[1,2,2,3,1,4,2]], 6], [[[5]], 1], [[[1,2,3]], 1]]
+  }
+}

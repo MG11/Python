@@ -1,0 +1,31 @@
+{
+  "captured": "2026-11-30",
+  "source": "Freshly reopened accepted-submission pages in signed-in Chrome",
+  "normalization": "Remove each browser-rendered sequential line-number prefix, strip trailing whitespace from each line, and ignore final blank lines. Do not change leading indentation or non-whitespace content.",
+  "checksum": "FNV-1a 32-bit, non-cryptographic; paired with normalized character count",
+  "accepted_sources": {
+    "3": ["76328d7b", 429],
+    "15": ["af390c89", 905],
+    "20": ["ff4c6c86", 323],
+    "1011": ["a84682fd", 616],
+    "121": ["af872dd1", 581],
+    "198": ["eddc1f88", 569],
+    "394": ["3865a530", 1033],
+    "63": ["888049cf", 490],
+    "1200": ["6b370ecd", 412],
+    "739": ["1d0cedf0", 426],
+    "844": ["abe3c05d", 518],
+    "1921": ["be624882", 342],
+    "300": ["248768f6", 290],
+    "70": ["2435a4cf", 328],
+    "239": ["46cb2d96", 1004],
+    "202": ["ce3660a5", 438],
+    "322": ["56412878", 374],
+    "560": ["3e1854e1", 503],
+    "122": ["0721ef3b", 291],
+    "75": ["8b0d16e9", 1001],
+    "55": ["5b766831", 269],
+    "875": ["b76d517f", 401],
+    "78": ["b24f2c05", 1670]
+  }
+}

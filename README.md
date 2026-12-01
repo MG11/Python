@@ -9,6 +9,7 @@ A topic-first collection of interview problems, reusable patterns, and solutions
 - [By language](indexes/by-language.md)
 - [By company](indexes/by-company/)
 - [Curated collections](indexes/collections/)
+- [Agoda solutions](agoda-solutions/INDEX.md) (standalone collection)
 - [Migration report](indexes/migration-report.md)
 
 ## Repository layout
@@ -19,6 +20,7 @@ A topic-first collection of interview problems, reusable patterns, and solutions
 - `resources/` — books, references, and interview notes
 - `indexes/` — generated ways to browse the collection
 - `tools/` — repository maintenance scripts
+- `agoda-solutions/` — preserved standalone Agoda collection with its own notes and validation harness
 
 ## Collection summary
 

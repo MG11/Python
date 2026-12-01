@@ -1,0 +1,42 @@
+{
+  "source_policy": "User-accepted implementations are preserved in their original language, including existing comments, debug prints, redundant classes and judge-supplied import dependencies. Rendered line numbers were removed and files end with a newline. No new code was submitted to LeetCode.",
+  "accepted": {
+    "3": [2203817751, "2026-11-26 15:36", 1036, "Python3"],
+    "15": [2168116184, "2026-10-10 17:31", 316, "Python3"],
+    "20": [2123043311, "2026-08-28 21:31", 103, "Python3"],
+    "1011": [2205517439, "2026-11-29 08:52", 90, "Python3"],
+    "121": [2205548348, "2026-11-29 09:23", 213, "Python3"],
+    "198": [1477963619, "2024-12-13 21:50", 70, "Python3"],
+    "394": [2205561175, "2026-11-29 09:43", 36, "Python3"],
+    "63": [638818069, "2022-02-11 01:38", 41, "Python3"],
+    "1200": [2205518679, "2026-11-29 08:54", 39, "Python3"],
+    "739": [2205542725, "2026-11-29 09:17", 48, "Python3"],
+    "844": [2205770849, "2026-11-29 17:23", 115, "Python3"],
+    "1921": [2205518052, "2026-11-29 08:53", 131, "Python3"],
+    "300": [2147695973, "2026-09-20 18:34", 57, "Python3"],
+    "70": [638822117, "2022-02-11 01:46", 45, "Python3"],
+    "239": [2169891361, "2026-10-12 11:30", 53, "Python3"],
+    "202": [606125812, "2021-12-24 00:51", 402, "C++"],
+    "322": [656989711, "2022-03-10 10:27", 188, "Python3"],
+    "560": [617122396, "2022-01-11 00:41", 89, "Python3"],
+    "122": [1328266198, "2024-07-21 14:36", 200, "Python3"],
+    "75": [608563637, "2021-12-28 19:53", 87, "Python3"],
+    "55": [1333241601, "2024-07-25 22:21", 172, "Python3"],
+    "875": [2205576548, "2026-11-29 10:20", 130, "Python3"],
+    "78": [609298575, "2021-12-30 00:33", 10, "C++"]
+  },
+  "original_problem_ids": [3178, 713, 724, 726, 1048, 767, 3787, 1209, 1331, 3893, 408, 697],
+  "notes": {
+    "121": "The preserved source comment says O(n) space; the implementation actually uses O(1) auxiliary space.",
+    "63": "The accepted source includes a debug print. The local harness records stdout separately without changing the source.",
+    "239": "The accepted source contains two Solution definitions and harmless pass statements. Python uses the second class.",
+    "300": "The preserved O(n^2) DP is accepted but does not satisfy the optional O(n log n) follow-up. Use binary-searched minimum tails for that follow-up.",
+    "75": "The preserved constant-space solution makes two passes. A Dutch-national-flag partition addresses the optional one-pass follow-up.",
+    "78": "Three classes were present in the accepted submission; Solution is the judge entry point. Instantiate a fresh object per call, as the judge does, because the result is a member.",
+    "844": "The LeetCode environment supplies itertools; the local harness supplies it without editing the user's source.",
+    "875": "The LeetCode environment supplies math. Integer ceiling division is an alternative that avoids floating point.",
+    "1921": "The accepted implementation uses floating-point arrival times. Integer deadlines (dist - 1) // speed avoid rounding in generalized larger constraints.",
+    "3787": "Mark every endpoint of any diameter, not merely the two endpoints found by a single BFS pair.",
+    "3893": "A central employee must overlap each teammate; the entire team need not share one common instant."
+  }
+}

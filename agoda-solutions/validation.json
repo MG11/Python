@@ -1,0 +1,233 @@
+{
+  "status": "passed-python-with-cpp-unverified",
+  "problems_tested": 33,
+  "python_solutions_tested": 33,
+  "cpp_solutions_compiled_and_tested": 0,
+  "cpp_unverified_problem_ids": [
+    202,
+    78
+  ],
+  "original_solutions_differential_and_scale_tested": 12,
+  "accepted_sources_matching_browser_checksums": 23,
+  "seed": 20261130,
+  "total_checks": 21350,
+  "per_problem": {
+    "3": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "15": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "20": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "1011": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "121": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "198": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "3178": {
+      "examples": 4,
+      "differential": 2450,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "394": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "63": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": true
+    },
+    "1200": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "739": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "713": {
+      "examples": 5,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "844": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "724": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "1921": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "300": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "726": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "1048": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "767": {
+      "examples": 5,
+      "differential": 9840,
+      "scale": 2,
+      "stdout_observed": false
+    },
+    "70": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "239": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "202": {
+      "examples": 0,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "3787": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 2,
+      "stdout_observed": false
+    },
+    "322": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "560": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "122": {
+      "examples": 3,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "1209": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 2,
+      "stdout_observed": false
+    },
+    "1331": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    },
+    "75": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "55": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "3893": {
+      "examples": 5,
+      "differential": 300,
+      "scale": 2,
+      "stdout_observed": false
+    },
+    "875": {
+      "examples": 4,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "78": {
+      "examples": 0,
+      "differential": 0,
+      "scale": 0,
+      "stdout_observed": false
+    },
+    "408": {
+      "examples": 6,
+      "differential": 6212,
+      "scale": 2,
+      "stdout_observed": false
+    },
+    "697": {
+      "examples": 4,
+      "differential": 300,
+      "scale": 1,
+      "stdout_observed": false
+    }
+  },
+  "limitations": [
+    "Local examples, independent small-input oracles, and scale checks are not hidden-judge acceptance.",
+    "The 23 previously accepted submissions retain their displayed historical acceptance metadata.",
+    "Judge-provided imports/types are supplied by the harness; accepted source files remain unchanged.",
+    "Fresh instances match the online judge's single-method-call lifecycle.",
+    "C++ local execution was explicitly skipped. On the capture machine, c++ exited 69 because the Xcode license had not been accepted. Historical LeetCode acceptance of both C++ submissions was verified in Chrome."
+  ]
+}
