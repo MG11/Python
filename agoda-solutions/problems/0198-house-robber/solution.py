@@ -7,7 +7,7 @@ class Solution:
 
         max1 = nums[start] + self.robHelper(nums, dp, start + 2)
         # ex: [4, 1, 1, 4]
-        max2 = max(self.robHelper(nums, dp, start + 1), self.robHelper(nums, dp, start + 2))
+        max2 = self.robHelper(nums, dp, start + 1)
         dp[start] = max(max1, max2)
         return dp[start]
 
