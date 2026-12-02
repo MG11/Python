@@ -4,7 +4,7 @@ All **35 problems** in the signed-in Premium account's [Agoda All-time company l
 
 The primary solutions reuse **23 user-accepted submissions** in their original languages (21 Python3, 2 C++). The other **12** are original Python3 implementations. All 35 descriptions and all 23 accepted submission sources were accessible; no retrieval gaps remain.
 
-Start with [the question index](INDEX.md). Each problem directory contains `question.md` with a paraphrased contract, constraints, examples, algorithm, complexity, source link, and provenance, plus `solution.py` or `solution.cpp`. `manifest.json` is the machine-readable index. No proprietary editorials or full problem statements were copied.
+Start with [the question index](INDEX.md). Each problem directory contains `question.md` with a paraphrased contract, constraints, examples, algorithm, complexity, source link, and provenance, plus `solution.py` or `solution.cpp`. Each also has a `README.md` explaining the actual solution's approach, DP state and transition (or algorithm state and updates for non-DP solutions), step-by-step dry-run tables, complexity, and edge cases. Dry runs use examples from the question or existing solution comments; solution source files remain unchanged. `manifest.json` is the machine-readable index. No proprietary editorials or full problem statements were copied.
 
 ## Running the collection
 
