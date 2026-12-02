@@ -3,6 +3,12 @@ class Solution:
         traversals, offset = divmod(k, n - 1)
         return offset if traversals % 2 == 0 else n - 1 - offset
 
+
+class Solution:
+    def numberOfChild(self, n: int, k: int) -> int:
+        t = k % (2 * (n - 1))
+        return t if t <= n - 1 else 2 * (n - 1) - t
+
 """
 ## Problem
 
