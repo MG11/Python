@@ -1,0 +1,14 @@
+{
+  "captured": "2026-12-02",
+  "source": "Accepted-submission source blocks rendered in authorized signed-in Copilot Browser",
+  "normalization": "Remove sequential browser line-number prefixes; strip trailing whitespace per line and final blank lines. Preserve indentation and all non-whitespace content. Files end with a newline.",
+  "checksum": "FNV-1a 32-bit paired with normalized character count",
+  "accepted_sources": {
+    "146": ["dcac3c5d", 1755],
+    "849": ["8dc9fbaa", 839],
+    "21": ["bf522c4b", 649],
+    "295": ["908110d6", 1068],
+    "5": ["c0e50c15", 1018],
+    "162": ["4ed17b08", 472]
+  }
+}

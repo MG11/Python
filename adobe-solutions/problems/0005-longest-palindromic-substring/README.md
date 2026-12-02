@@ -10,10 +10,11 @@ longest expansion. This is center expansion, not a DP implementation.
 
 ## State and updates
 
-`left` and `right` move one position outward after every match. When expansion
-stops, `[left+1, right)` is the maximal palindrome for that center and its
-length is `right-left-1`. Replace `best_start` and `best_length` only for a
-strict improvement. Slice once at the end; do not copy on every expansion.
+In the preserved accepted source, `start` and `end` move outward after every
+match. When expansion stops, `[start+1, end)` is the maximal palindrome for
+that center and its length is `end-start-1`. On a strict improvement, update
+`maxLength` and copy `s[start+1:end]` into `outputString`. Odd and even
+expansions are written as separate blocks; comments are preserved.
 
 ## Dry run
 
@@ -28,7 +29,7 @@ strict improvement. Slice once at the end; do not copy on every expansion.
 | 4 (`q`) | `q` | Empty | `aba` |
 
 At center 2, match `b`, then the two `a` characters, then stop because
-`c != q`. Final boundaries are `left=0`, `right=4`, yielding `s[1:4]`.
+`c != q`. Final boundaries are `start=0`, `end=4`, yielding `s[1:4]`.
 
 ## Why it works
 
@@ -39,7 +40,9 @@ at every position are tried, the global longest cannot be missed.
 ## Complexity and edge cases
 
 `O(n^2)` worst-case time (for example all equal characters).
-`O(1)` auxiliary space; the returned string occupies `O(L)` space.
+Constant scalar state; `O(n)` peak storage including the best string and
+temporary slices. The implementation copies each improving candidate, rather
+than saving boundaries and slicing once. Total copying remains within `O(n^2)`.
 Single characters, repeated characters, even answers, case distinctions,
 and tied longest answers work without special cases. Empty input, though
 outside the stated constraints, returns an empty string.

@@ -23,6 +23,12 @@ Length 2..20000. At least one seat is occupied and at least one is empty.
 
 ## Solution and evidence
 
-[Original Python3 solution](solution.py) | [Explanation and dry run](README.md).
-One occupied-index scan: `O(n)` time, `O(1)` auxiliary space.
-Local results: [validation.json](../../validation.json); no acceptance claim.
+[Preserved user-accepted Python3 solution](solution.py) |
+[Explanation and dry run](README.md).
+[Accepted submission](https://leetcode.com/problems/maximize-distance-to-closest-person/submissions/2208122830/),
+displayed `Dec 02, 2026 23:22` (timezone unspecified), **82/82 testcases passed**.
+Retrieved through authorized Copilot Browser on December 2, 2026.
+Only rendered line numbers and trailing whitespace were removed.
+
+Two directional distance arrays: `O(n)` time, `O(n)` auxiliary space.
+Local results: [validation.json](../../validation.json); separate from acceptance.

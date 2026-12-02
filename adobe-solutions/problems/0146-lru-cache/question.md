@@ -26,6 +26,13 @@ Check updates, capacity 1, missing reads, and stored value 0.
 
 ## Solution and evidence
 
-[Original Python3 solution](solution.py) | [Explanation and dry run](README.md).
-Uses `OrderedDict`; average `O(1)` per operation, `O(capacity)` space.
-Local results are in `../../validation.json`. No accepted submission is claimed.
+[Preserved user-accepted Python3 solution](solution.py) |
+[Explanation and dry run](README.md).
+[Accepted submission](https://leetcode.com/problems/lru-cache/submissions/2122828214/),
+displayed `Aug 28, 2026 17:02` (timezone unspecified), **23/23 testcases passed**.
+Retrieved through authorized Copilot Browser on December 2, 2026.
+Only rendered line numbers and trailing whitespace were removed.
+
+Uses a hash map plus doubly linked list; average `O(1)` per operation and
+`O(capacity)` space. Local checks and source-fidelity results:
+[validation.json](../../validation.json). Historical acceptance is separate evidence.

@@ -4,21 +4,23 @@
 
 ## Approach
 
-Keep values and usage order in an `OrderedDict`. The first entry is least
-recently used and the last is most recently used. This standard-library
-container supplies the hash lookup and linked-order operations that a manual
-hash map plus doubly linked list would implement.
+The preserved accepted implementation uses a hash map `data` for key-to-node
+lookup and a doubly linked list for usage order. Sentinel `head` and `tail`
+avoid special cases at either end. `head.next` is most recently used;
+`tail.prev` is least recently used.
 
 ## State and updates
 
-`cache` maps keys to values in LRU-to-MRU order. `get` returns `-1` for an
-absent key without changing the order; otherwise it moves the key to the end.
-`put` assigns the value and moves that key to the end, then removes the first
-entry if capacity was exceeded. Updating an existing key does not grow the map.
+`moveFront(node)` detaches any existing links and inserts the node immediately
+after `head`. A successful `get` calls it and returns `node.val`.
+`put` updates an existing node or allocates one; if insertion would exceed
+capacity, `deleteLast()` removes `tail.prev` from both the list and map.
+Finally `put` moves its node to the front. A missing `get` returns `-1`.
 
 ## Dry run
 
-Capacity 2; entries below are shown LRU first.
+Capacity 2; entries below are shown in logical LRU-to-MRU order, the reverse
+of traversal from `head.next`.
 
 | Operation | Entries afterward | Result |
 |---|---|---|
@@ -32,14 +34,17 @@ Capacity 2; entries below are shown LRU first.
 
 ## Why it works
 
-Initially the usage order is empty. Every successful access moves exactly its
-key behind all less recently used keys. Thus the first entry is always the
-correct victim. A single removal restores the capacity invariant after insertion.
+Initially the usage list is empty. Every successful access places its node
+ahead of all less recently accessed nodes. Therefore `tail.prev` is always
+the correct victim, and deleting it from both structures preserves membership
+consistency and the capacity bound.
 
 ## Complexity and edge cases
 
 Average `O(1)` time per read/write, `O(C)` space for capacity `C`.
-A dictionary membership test distinguishes a missing key from a stored zero.
+Dictionary values are node objects, so the source's truthiness checks do not
+mistake a stored value zero for a missing key.
 Capacity 1 still follows the same eviction rule; capacity 0 is outside the
-contract. A manual hash map and linked list is the alternative if built-in
-ordered containers are disallowed by an interviewer.
+contract. `OrderedDict` would simplify this design, but the user's manual
+implementation is preserved instead. See [question provenance](question.md)
+for the accepted submission and capture details.

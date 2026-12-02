@@ -23,7 +23,13 @@ Length 1..1000; characters are English letters and digits.
 
 ## Solution and evidence
 
-[Original Python3 solution](solution.py) | [Explanation and dry run](README.md).
-Center expansion: `O(n^2)` time, `O(1)` auxiliary space excluding the
-returned substring.
-Local results: [validation.json](../../validation.json); no acceptance claim.
+[Preserved user-accepted Python3 solution](solution.py) |
+[Explanation and dry run](README.md).
+[Accepted submission](https://leetcode.com/problems/longest-palindromic-substring/submissions/2120687528/),
+displayed `Aug 26, 2026 16:11` (timezone unspecified), **144/144 testcases passed**.
+Retrieved through authorized Copilot Browser on December 2, 2026.
+Only rendered line numbers and trailing whitespace were removed.
+
+Center expansion: `O(n^2)` time, `O(n)` peak string storage including
+intermediate/returned slices; constant scalar state.
+Local results: [validation.json](../../validation.json); separate from acceptance.

@@ -4,8 +4,21 @@
   "filter": "6 months",
   "company_heading_total": 134,
   "total": 11,
-  "original": 11,
-  "user_accepted": 0,
+  "original": 5,
+  "user_accepted": 6,
+  "submission_capture": "2026-12-02",
+  "source_fidelity": "source-fidelity.json",
+  "known_source_issues": [
+    {
+      "id": 295,
+      "description": "Preserved accepted source compares a new value with the negated lower-heap root in its upper-heap branch; this can break partition ordering for negative values.",
+      "stream": [-8, -5, -4],
+      "expected_median": -5,
+      "accepted_source_median": -4,
+      "corrected_solution": "problems/0295-find-median-from-data-stream/solution_fixed.py",
+      "correction_acceptance": "Local validation only; not submitted"
+    }
+  ],
   "coverage_gaps": [],
   "problems": [
     {
@@ -16,7 +29,11 @@
       "url": "https://leetcode.com/problems/lru-cache/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/lru-cache/submissions/2122828214/",
+      "submitted_at_displayed": "Aug 28, 2026 17:02",
+      "historical_tests_passed": 23,
       "path": "problems/0146-lru-cache",
       "solution": "problems/0146-lru-cache/solution.py"
     },
@@ -29,6 +46,8 @@
       "description_access": "full",
       "language": "Python3",
       "provenance": "Original implementation",
+      "previously_solved": false,
+      "submission_history": "No data",
       "path": "problems/2444-count-subarrays-with-fixed-bounds",
       "solution": "problems/2444-count-subarrays-with-fixed-bounds/solution.py"
     },
@@ -40,7 +59,11 @@
       "url": "https://leetcode.com/problems/maximize-distance-to-closest-person/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/maximize-distance-to-closest-person/submissions/2208122830/",
+      "submitted_at_displayed": "Dec 02, 2026 23:22",
+      "historical_tests_passed": 82,
       "path": "problems/0849-maximize-distance-to-closest-person",
       "solution": "problems/0849-maximize-distance-to-closest-person/solution.py"
     },
@@ -53,6 +76,8 @@
       "description_access": "full",
       "language": "Python3",
       "provenance": "Original implementation",
+      "previously_solved": false,
+      "submission_history": "No data",
       "path": "problems/0430-flatten-a-multilevel-doubly-linked-list",
       "solution": "problems/0430-flatten-a-multilevel-doubly-linked-list/solution.py"
     },
@@ -64,7 +89,11 @@
       "url": "https://leetcode.com/problems/merge-two-sorted-lists/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/merge-two-sorted-lists/submissions/1846062273/",
+      "submitted_at_displayed": "Dec 03, 2025 21:50",
+      "historical_tests_passed": 208,
       "path": "problems/0021-merge-two-sorted-lists",
       "solution": "problems/0021-merge-two-sorted-lists/solution.py"
     },
@@ -76,7 +105,13 @@
       "url": "https://leetcode.com/problems/find-median-from-data-stream/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/find-median-from-data-stream/submissions/1412892534/",
+      "submitted_at_displayed": "Oct 06, 2024 00:08",
+      "historical_tests_passed": 21,
+      "local_status": "Preserved accepted source has a reproduced failure; use corrected_solution for the validated correction",
+      "corrected_solution": "problems/0295-find-median-from-data-stream/solution_fixed.py",
       "path": "problems/0295-find-median-from-data-stream",
       "solution": "problems/0295-find-median-from-data-stream/solution.py"
     },
@@ -89,6 +124,8 @@
       "description_access": "full",
       "language": "Python3",
       "provenance": "Original implementation",
+      "previously_solved": false,
+      "submission_history": "No data",
       "path": "problems/1739-building-boxes",
       "solution": "problems/1739-building-boxes/solution.py"
     },
@@ -101,6 +138,8 @@
       "description_access": "full",
       "language": "SQL",
       "provenance": "Original implementation",
+      "previously_solved": false,
+      "submission_history": "No data",
       "path": "problems/0176-second-highest-salary",
       "solution": "problems/0176-second-highest-salary/solution.sql"
     },
@@ -112,7 +151,11 @@
       "url": "https://leetcode.com/problems/longest-palindromic-substring/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/longest-palindromic-substring/submissions/2120687528/",
+      "submitted_at_displayed": "Aug 26, 2026 16:11",
+      "historical_tests_passed": 144,
       "path": "problems/0005-longest-palindromic-substring",
       "solution": "problems/0005-longest-palindromic-substring/solution.py"
     },
@@ -125,6 +168,8 @@
       "description_access": "full",
       "language": "Python3",
       "provenance": "Original implementation",
+      "previously_solved": false,
+      "submission_history": "No data",
       "path": "problems/1797-design-authentication-manager",
       "solution": "problems/1797-design-authentication-manager/solution.py"
     },
@@ -136,7 +181,11 @@
       "url": "https://leetcode.com/problems/find-peak-element/description/",
       "description_access": "full",
       "language": "Python3",
-      "provenance": "Original implementation",
+      "provenance": "User accepted",
+      "previously_solved": true,
+      "submission_url": "https://leetcode.com/problems/find-peak-element/submissions/608488872/",
+      "submitted_at_displayed": "Dec 28, 2021 15:52",
+      "historical_tests_passed": 63,
       "path": "problems/0162-find-peak-element",
       "solution": "problems/0162-find-peak-element/solution.py"
     }

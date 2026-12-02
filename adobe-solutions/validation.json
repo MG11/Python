@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:54:31.089298+00:00",
+  "generated_at": "2026-12-02T18:15:06.997985+00:00",
   "command": "python3 adobe-solutions/validate.py",
   "python": "3.14.7",
   "random_seed": 20261202,
@@ -16,9 +16,13 @@
     1797,
     162
   ],
-  "test_groups_run": 12,
-  "status": "passed",
+  "test_groups_run": 13,
+  "status": "passed_with_known_source_issue",
   "tests": [
+    {
+      "name": "__main__.CollectionTests.test_accepted_source_fidelity",
+      "status": "passed"
+    },
     {
       "name": "__main__.CollectionTests.test_authentication_manager",
       "status": "passed"
@@ -69,8 +73,24 @@
     }
   ],
   "failures": [],
+  "known_source_issues": [
+    {
+      "id": 295,
+      "description": "Preserved accepted source compares a new value with the negated lower-heap root in its upper-heap branch; this can break partition ordering for negative values.",
+      "stream": [
+        -8,
+        -5,
+        -4
+      ],
+      "expected_median": -5,
+      "accepted_source_median": -4,
+      "corrected_solution": "problems/0295-find-median-from-data-stream/solution_fixed.py",
+      "correction_acceptance": "Local validation only; not submitted"
+    }
+  ],
   "limitations": [
     "Local checks, not a LeetCode submission or hidden-test acceptance.",
+    "Median accepted snapshot has a reproduced negative-input failure; comprehensive correctness tests validate solution_fixed.py instead.",
     "SQL executed with SQLite; no live MySQL server used.",
     "Small box geometry checks enumerate corner-compressed floor shapes."
   ]

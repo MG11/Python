@@ -18,17 +18,26 @@ directory contains:
   correctness reasoning, complexity, and edge cases.
 
 All 11 description pages were accessible. No full proprietary statements or
-editorials are reproduced. Solutions are original implementations for this
-collection, **not retrieved accepted submissions**. Existing repository
-implementations were inspected for prior art; the collection uses the same
-standard techniques where appropriate, with self-contained imports and linked
-list models. In particular, Merge Two Sorted Lists reuses the input nodes,
-as required by the current contract, rather than copying their values.
+editorials are reproduced. The primary solutions now reuse **6 user-accepted
+Python3 submissions**, selected as the most recent displayed Accepted
+submission in each solved question's history. The other **5** remain original
+implementations: their histories displayed **No data**. This includes the
+newly solved seat-distance question, submitted on December 2.
+
+**Known issue in an accepted snapshot:** the median-stream submission returns
+`-4` for `[-8,-5,-4]`, whose median is `-5`. Its original source is preserved
+in `solution.py`; the separately labeled
+[solution_fixed.py](problems/0295-find-median-from-data-stream/solution_fixed.py)
+corrects one heap-root comparison and imports `heapq`. The correction passes
+local checks but was not submitted. Historical acceptance is not a guarantee
+that a source passes every valid case.
 
 `manifest.json` preserves the order and machine-readable paths.
 `provenance.json` records browser access, scope, and implementation provenance.
-There are no description-access gaps. Submission histories were not requested
-or accessed, and no acceptance claims are made.
+All 11 histories were checked through the authorized browser; there were no
+access gaps. Accepted submission URLs, displayed dates, and historical testcase
+counts are recorded per problem. `source-fidelity.json` and the validator check
+the six preserved sources against browser-computed fingerprints.
 
 ## Running the collection
 
@@ -53,9 +62,16 @@ cases. It also checks collection order, paths, and documentation links.
 `validation.json` is regenerated with the actual results; a failure exits
 nonzero and is recorded explicitly.
 
-Run individual Python modules by importing the problem's `solution.py` and
-calling its LeetCode-compatible entry point; linked-list classes are included
-for local use. LeetCode supplies equivalent classes in its own judge.
+Accepted sources keep their original code, comments, names, and judge-provided
+dependencies. Only browser line-number decorations and trailing whitespace
+were removed. The harness supplies `List`, `Optional`, `ListNode`, and `heapq`
+where LeetCode normally provides them; it does not edit accepted source files.
+For independent execution of those snapshots, supply the same judge context.
+Other Python solutions include their imports and models.
+
+The report uses `passed_with_known_source_issue` when all checks succeed while
+also confirming the archived median failure. Comprehensive median correctness
+checks run against the corrected variant, not falsely against the archived one.
 
 Local checks are not a LeetCode submission or proof of hidden-test acceptance.
 No solutions were submitted to LeetCode. Publishing this collection to GitHub

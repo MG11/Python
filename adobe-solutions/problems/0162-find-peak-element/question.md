@@ -24,6 +24,13 @@ Strictly increasing/decreasing arrays have a peak at an endpoint.
 
 ## Solution and evidence
 
-[Original Python3 solution](solution.py) | [Explanation and dry run](README.md).
+[Preserved user-accepted Python3 solution](solution.py) |
+[Explanation and dry run](README.md).
+[Accepted submission](https://leetcode.com/problems/find-peak-element/submissions/608488872/),
+displayed `Dec 28, 2021 15:52` (timezone unspecified), **63/63 testcases passed**.
+Retrieved through authorized Copilot Browser on December 2, 2026.
+Only rendered line numbers and trailing whitespace were removed.
+The judge supplies `List`; the validator does so without changing the source.
+
 Binary search on slope: `O(log n)` time, `O(1)` auxiliary space.
-Local results: [validation.json](../../validation.json); no acceptance claim.
+Local results: [validation.json](../../validation.json); separate from acceptance.

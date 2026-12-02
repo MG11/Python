@@ -14,7 +14,23 @@
   "description_pages_read": [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162],
   "coverage_gaps": [],
   "question_text": "Original concise paraphrases of browser-verified contracts; custom examples. Not full copied statements.",
-  "solution_sources": "All 11 implementations written for this collection. Standard algorithms, no editorials or submission histories retrieved.",
+  "solution_sources": "Six most recent accepted Python3 submissions retrieved from the user's signed-in histories; five original implementations retained for questions whose histories showed No data. No editorials copied.",
+  "submission_capture": "2026-12-02",
+  "submission_selection": "Most recent displayed Accepted submission for each solved question; all six were Python3.",
+  "submission_timestamp_timezone": "Unspecified by the displayed submission panels; timestamps recorded exactly as displayed.",
+  "submission_histories_checked": [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162],
+  "accepted_submission_ids": {
+    "146": 2122828214,
+    "849": 2208122830,
+    "21": 1846062273,
+    "295": 1412892534,
+    "5": 2120687528,
+    "162": 608488872
+  },
+  "no_submission_data": [2444, 430, 1739, 176, 1797],
+  "preservation": "Accepted source is unchanged except removing rendered line numbers and trailing whitespace and adding a final newline. Judge-provided dependencies are supplied by validate.py, not inserted into preserved source.",
+  "source_fidelity": "source-fidelity.json records browser-computed normalized character counts and FNV-1a fingerprints.",
+  "known_source_issue": "Problem 295's accepted source returns -4 for [-8,-5,-4] (expected -5). Preserved unchanged; separately labeled solution_fixed.py corrects the heap-root comparison and adds its own heapq import.",
   "existing_repository_prior_art_inspected": [
     "problems/design/0146-lru-cache/solutions/python.py",
     "problems/heaps/0295-median-of-running-stream/solutions/python.py",
@@ -22,8 +38,8 @@
     "problems/binary-search/0162-find-peak-element/solutions/python.py",
     "problems/dynamic-programming/0005-longest-palindromic-substring/solutions/python.py"
   ],
-  "prior_art_notes": "Original variants with explicit imports. Merge solution splices original nodes instead of copying values. No existing source files modified.",
-  "acceptance_evidence": "None claimed; local validation only. No submissions made.",
+  "prior_art_notes": "Six original collection variants replaced by browser-verified accepted sources. Canonical existing repository source files remain unchanged.",
+  "acceptance_evidence": "Six historical Accepted panels, submission URLs, displayed timestamps, and historical testcase counts recorded in manifest.json. Historical acceptance is not a guarantee of current correctness. No new submissions made.",
   "sql_validation": "Executed using Python standard-library sqlite3; MySQL-compatible query, not verified on a live MySQL server.",
-  "tab_disposition": "Claimed user company tab restored to original URL and released, not closed."
+  "tab_disposition": "Description-capture company tab and later submission-capture palindrome tab restored to their original URLs and released, not closed."
 }

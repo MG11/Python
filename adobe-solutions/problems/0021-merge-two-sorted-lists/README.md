@@ -10,10 +10,11 @@ initial linking; it is not part of the returned list.
 
 ## State and updates
 
-`tail` ends the merged prefix. `list1` and `list2` point to the unmerged
-suffixes. Attach the smaller node, advance only that input pointer, and
-advance `tail`. On equal values, choose list1 first. Finally connect
-`tail.next` to the remaining suffix and return `dummy.next`.
+In the preserved accepted source, `start` moves as the output tail while
+`temp` retains the dummy node. `p1` and `p2` point to the unmerged suffixes.
+Attach the smaller node, advance only its input pointer, and advance `start`.
+On equal values choose list2's node. Connect `start.next` to the remaining
+suffix and return `temp.next`.
 
 ## Dry run
 
@@ -21,8 +22,8 @@ Inputs A=`[-3,2,8]`, B=`[-3,4]`.
 
 | Heads before choice | Chosen node | Output prefix |
 |---|---|---|
-| A:-3, B:-3 | A:-3 | `[-3]` |
-| A:2, B:-3 | B:-3 | `[-3,-3]` |
+| A:-3, B:-3 | B:-3 | `[-3]` |
+| A:-3, B:4 | A:-3 | `[-3,-3]` |
 | A:2, B:4 | A:2 | `[-3,-3,2]` |
 | A:8, B:4 | B:4 | `[-3,-3,2,4]` |
 | A:8, B:empty | Attach A suffix | `[-3,-3,2,4,8]` |
@@ -41,3 +42,6 @@ special loop; duplicates and negative numbers work normally. Inputs are
 assumed disjoint, acyclic lists as in the judge, not intersecting chains.
 Tests compare node identities as well as values. A recursive merge is
 shorter but uses up to `O(m+n)` call-stack space.
+
+`Optional` and `ListNode` are supplied by the judge or the local validator.
+They were not inserted into the preserved accepted file.
