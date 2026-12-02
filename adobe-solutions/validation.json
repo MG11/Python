@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-02T17:54:31.089298+00:00",
+  "command": "python3 adobe-solutions/validate.py",
+  "python": "3.14.7",
+  "random_seed": 20261202,
+  "problems": [
+    146,
+    2444,
+    849,
+    430,
+    21,
+    295,
+    1739,
+    176,
+    5,
+    1797,
+    162
+  ],
+  "test_groups_run": 12,
+  "status": "passed",
+  "tests": [
+    {
+      "name": "__main__.CollectionTests.test_authentication_manager",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_building_boxes",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_collection_contract_and_links",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_fixed_bound_subarrays",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_flatten_multilevel_list",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_longest_palindrome",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_lru_cache",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_median_stream",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_merge_sorted_lists",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_peak_element",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_seat_distance",
+      "status": "passed"
+    },
+    {
+      "name": "__main__.CollectionTests.test_second_highest_salary",
+      "status": "passed"
+    }
+  ],
+  "failures": [],
+  "limitations": [
+    "Local checks, not a LeetCode submission or hidden-test acceptance.",
+    "SQL executed with SQLite; no live MySQL server used.",
+    "Small box geometry checks enumerate corner-compressed floor shapes."
+  ]
+}

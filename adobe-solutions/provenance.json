@@ -1,0 +1,29 @@
+{
+  "captured": "2026-12-02",
+  "source": "https://leetcode.com/company/adobe/?favoriteSlug=adobe-six-months",
+  "access_method": "Authorized signed-in Chrome through Copilot Browser extension",
+  "list_observations": {
+    "selected_filter": "6 months",
+    "company_heading_total": 134,
+    "filtered_total": 11,
+    "order": [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162],
+    "easy": 1,
+    "medium": 7,
+    "hard": 3
+  },
+  "description_pages_read": [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162],
+  "coverage_gaps": [],
+  "question_text": "Original concise paraphrases of browser-verified contracts; custom examples. Not full copied statements.",
+  "solution_sources": "All 11 implementations written for this collection. Standard algorithms, no editorials or submission histories retrieved.",
+  "existing_repository_prior_art_inspected": [
+    "problems/design/0146-lru-cache/solutions/python.py",
+    "problems/heaps/0295-median-of-running-stream/solutions/python.py",
+    "problems/linked-lists/0021-merged-sorted-lists/solutions/python.py",
+    "problems/binary-search/0162-find-peak-element/solutions/python.py",
+    "problems/dynamic-programming/0005-longest-palindromic-substring/solutions/python.py"
+  ],
+  "prior_art_notes": "Original variants with explicit imports. Merge solution splices original nodes instead of copying values. No existing source files modified.",
+  "acceptance_evidence": "None claimed; local validation only. No submissions made.",
+  "sql_validation": "Executed using Python standard-library sqlite3; MySQL-compatible query, not verified on a live MySQL server.",
+  "tab_disposition": "Claimed user company tab restored to original URL and released, not closed."
+}

@@ -10,6 +10,7 @@ A topic-first collection of interview problems, reusable patterns, and solutions
 - [By company](indexes/by-company/)
 - [Curated collections](indexes/collections/)
 - [Agoda solutions](agoda-solutions/INDEX.md) (standalone collection)
+- [Adobe six-month solutions](adobe-solutions/INDEX.md) (standalone collection)
 - [Migration report](indexes/migration-report.md)
 
 ## Repository layout
@@ -21,6 +22,7 @@ A topic-first collection of interview problems, reusable patterns, and solutions
 - `indexes/` — generated ways to browse the collection
 - `tools/` — repository maintenance scripts
 - `agoda-solutions/` — preserved standalone Agoda collection with its own notes and validation harness
+- `adobe-solutions/` — Adobe six-month questions, solutions, explanations, and local validation
 
 ## Collection summary
 
