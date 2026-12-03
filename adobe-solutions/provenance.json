@@ -14,7 +14,15 @@
   "description_pages_read": [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162],
   "coverage_gaps": [],
   "question_text": "Original concise paraphrases of browser-verified contracts; custom examples. Not full copied statements.",
-  "solution_sources": "Six most recent accepted Python3 submissions retrieved from the user's signed-in histories; five original implementations retained for questions whose histories showed No data. No editorials copied.",
+  "solution_sources": "Six most recent accepted Python3 submissions retrieved from the user's signed-in histories. Five are primary solutions; problem 849's accepted two-pass source is preserved as solution_accepted.py. Its primary solution is a user-requested zero-run scan added December 3, 2026. Five other original implementations remain for questions whose histories showed No data. No editorials copied.",
+  "user_requested_variant": {
+    "id": 849,
+    "updated": "2026-12-03",
+    "approach": "Scan consecutive zero-runs and compare their best boundary/interior distances",
+    "solution": "problems/0849-maximize-distance-to-closest-person/solution.py",
+    "accepted_reference": "problems/0849-maximize-distance-to-closest-person/solution_accepted.py",
+    "acceptance": "Zero-run variant locally validated, not submitted"
+  },
   "submission_capture": "2026-12-02",
   "submission_selection": "Most recent displayed Accepted submission for each solved question; all six were Python3.",
   "submission_timestamp_timezone": "Unspecified by the displayed submission panels; timestamps recorded exactly as displayed.",

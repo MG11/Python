@@ -23,12 +23,18 @@ Length 2..20000. At least one seat is occupied and at least one is empty.
 
 ## Solution and evidence
 
-[Preserved user-accepted Python3 solution](solution.py) |
+[Primary zero-run Python3 solution](solution.py) |
 [Explanation and dry run](README.md).
+Requested on December 3, 2026; locally validated, not submitted to LeetCode.
+Scan all zero-runs: use the whole run length at an endpoint, or
+`(length + 1) // 2` between two people. Compare achievable distances rather
+than simply choosing the longest run. Time `O(n)`, auxiliary space `O(1)`.
+
+Your [preserved accepted two-pass solution](solution_accepted.py) is retained
+separately, using `O(n)` time and `O(n)` auxiliary space.
 [Accepted submission](https://leetcode.com/problems/maximize-distance-to-closest-person/submissions/2208122830/),
 displayed `Dec 02, 2026 23:22` (timezone unspecified), **82/82 testcases passed**.
 Retrieved through authorized Copilot Browser on December 2, 2026.
 Only rendered line numbers and trailing whitespace were removed.
 
-Two directional distance arrays: `O(n)` time, `O(n)` auxiliary space.
 Local results: [validation.json](../../validation.json); separate from acceptance.

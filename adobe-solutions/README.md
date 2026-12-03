@@ -18,11 +18,14 @@ directory contains:
   correctness reasoning, complexity, and edge cases.
 
 All 11 description pages were accessible. No full proprietary statements or
-editorials are reproduced. The primary solutions now reuse **6 user-accepted
-Python3 submissions**, selected as the most recent displayed Accepted
-submission in each solved question's history. The other **5** remain original
-implementations: their histories displayed **No data**. This includes the
-newly solved seat-distance question, submitted on December 2.
+editorials are reproduced. **6 user-accepted Python3 submissions** are preserved,
+selected as the most recent displayed Accepted submission for each solved
+question. Five remain primary solutions. At the user's request on December 3,
+the seat-distance primary solution now scans zero-runs in `O(n)` time and
+`O(1)` auxiliary space; its accepted two-pass source remains separately in
+`solution_accepted.py`. The other five questions retain original implementations
+because their histories displayed **No data**. Thus there are five accepted
+and six original primary solutions, plus the preserved seat-distance reference.
 
 **Known issue in an accepted snapshot:** the median-stream submission returns
 `-4` for `[-8,-5,-4]`, whose median is `-5`. Its original source is preserved

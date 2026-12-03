@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent
 SEED = 20261202
 ORDER = [146, 2444, 849, 430, 21, 295, 1739, 176, 5, 1797, 162]
 ACCEPTED_IDS = {146, 849, 21, 295, 5, 162}
+PRIMARY_ACCEPTED_IDS = ACCEPTED_IDS - {849}
 sys.dont_write_bytecode = True
 
 
@@ -56,8 +57,9 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(manifest["filter"], "6 months")
         self.assertEqual(manifest["company_heading_total"], 134)
         self.assertEqual(manifest["coverage_gaps"], [])
-        self.assertEqual(manifest["user_accepted"], len(ACCEPTED_IDS))
-        self.assertEqual(manifest["original"], len(ORDER) - len(ACCEPTED_IDS))
+        self.assertEqual(manifest["user_accepted"], len(PRIMARY_ACCEPTED_IDS))
+        self.assertEqual(manifest["original"], len(ORDER) - len(PRIMARY_ACCEPTED_IDS))
+        self.assertEqual(manifest["preserved_user_accepted"], len(ACCEPTED_IDS))
         self.assertEqual(sum(p["language"] == "Python3"
                              for p in manifest["problems"]), 10)
         provenance = json.loads((ROOT / "provenance.json").read_text())
@@ -78,11 +80,15 @@ class CollectionTests(unittest.TestCase):
             self.assertEqual(solution.parent, folder)
             self.assertTrue(solution.is_file(), str(solution))
             self.assertEqual(entry["description_access"], "full")
-            if entry["id"] in ACCEPTED_IDS:
+            if entry["id"] in PRIMARY_ACCEPTED_IDS:
                 self.assertEqual(entry["provenance"], "User accepted")
                 self.assertTrue(entry["previously_solved"])
                 self.assertIn("/submissions/", entry["submission_url"])
                 self.assertGreater(entry["historical_tests_passed"], 0)
+            elif entry.get("accepted_solution"):
+                self.assertEqual(entry["provenance"], "Original implementation")
+                self.assertTrue(entry["previously_solved"])
+                self.assertTrue((ROOT / entry["accepted_solution"]).is_file())
             else:
                 self.assertEqual(entry["provenance"], "Original implementation")
                 self.assertEqual(entry["submission_history"], "No data")
@@ -104,7 +110,8 @@ class CollectionTests(unittest.TestCase):
         evidence = json.loads((ROOT / "source-fidelity.json").read_text())
         self.assertEqual(set(map(int, evidence["accepted_sources"])), ACCEPTED_IDS)
         for problem_id in ACCEPTED_IDS:
-            path = ROOT / self.entries[problem_id]["solution"]
+            entry = self.entries[problem_id]
+            path = ROOT / entry.get("accepted_solution", entry["solution"])
             normalized = "\n".join(
                 line.rstrip() for line in path.read_text().splitlines()
             ).rstrip("\n")
@@ -180,6 +187,9 @@ class CollectionTests(unittest.TestCase):
 
     def test_seat_distance(self):
         solution = self.modules[849]["Solution"]()
+        archived = runpy.run_path(
+            str(ROOT / self.entries[849]["accepted_solution"])
+        )["Solution"]()
         for size in range(2, 10):
             for seats in itertools.product((0, 1), repeat=size):
                 if not 0 < sum(seats) < size:
@@ -189,13 +199,24 @@ class CollectionTests(unittest.TestCase):
                     min(abs(i - j) for j in occupied)
                     for i, value in enumerate(seats) if not value
                 )
-                self.assertEqual(
-                    solution.maxDistToClosest(list(seats)), expected, seats
-                )
+                values = list(seats)
+                self.assertEqual(solution.maxDistToClosest(values), expected, seats)
+                self.assertEqual(values, list(seats), "Input seats were modified")
+                self.assertEqual(archived.maxDistToClosest(list(seats)), expected)
+        for seats, expected in (
+            ([0, 0, 0, 1, 0, 0, 0, 0, 1], 3),
+            ([1, 0, 0, 0, 0, 1, 0, 0, 0], 3),
+            ([1, 0, 0, 0, 1], 2),
+            ([0, 1], 1),
+            ([1, 0], 1),
+        ):
+            self.assertEqual(solution.maxDistToClosest(seats), expected)
         self.assertEqual(
             solution.maxDistToClosest([0, 0, 1, 0, 0, 0, 0, 1, 0]), 2
         )
         self.assertEqual(solution.maxDistToClosest([1] + [0] * 19998 + [1]), 9999)
+        self.assertEqual(solution.maxDistToClosest([1] + [0] * 19999), 19999)
+        self.assertEqual(solution.maxDistToClosest([0] * 19999 + [1]), 19999)
 
     def test_flatten_multilevel_list(self):
         node_type = self.modules[430]["Node"]
