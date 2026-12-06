@@ -1,0 +1,643 @@
+{
+  "capture_date": "2026-12-06",
+  "python": "3.14.7",
+  "sqlite": "3.50.4",
+  "cpp_standard": "C++17",
+  "java_required": "Java 21",
+  "mysql_live_validation": false,
+  "sql_note": "SQLite execution; DATEDIFF(date,date) registered for problem 197",
+  "python_recursion_limit": 200000,
+  "random_seeds": "20261206 + problem id, plus explicitly fixed supplemental seeds",
+  "structural_status": "passed",
+  "problems": [
+    {
+      "id": 1,
+      "language": "Python3",
+      "source_sha256": "28bac583970f3a8c1156a6007ec4643a0569fc815c1bae56717a4cd33adfe530",
+      "status": "passed",
+      "checks": 17
+    },
+    {
+      "id": 2,
+      "language": "Python3",
+      "source_sha256": "cd7a9bd84279b6540269104f43cbaefeee365e5c5f117cdfcee2f811e94fa789",
+      "status": "passed",
+      "checks": 249
+    },
+    {
+      "id": 9,
+      "language": "Python3",
+      "source_sha256": "f6317f247743ce2f54c0b5558ee74c9ed4578e674794a08c5cc1fb79e6a607c8",
+      "status": "passed",
+      "checks": 86
+    },
+    {
+      "id": 14,
+      "language": "Python3",
+      "source_sha256": "325b4523a9260657d5423241266c611eebfe1e5f70f196071c4522341ab0e8e3",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 22,
+      "language": "Python3",
+      "source_sha256": "bc604ebd523b249558c7eef549b6885164eebaf6f20d00a0bd9d68100b8d6f1c",
+      "status": "passed",
+      "checks": 7
+    },
+    {
+      "id": 42,
+      "language": "Python3",
+      "source_sha256": "706041987a64a1c4184af0b2a650e6d1edfc0157bb4dffcd93ab0c0d407f263d",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 56,
+      "language": "Python3",
+      "source_sha256": "e0bb2d67675531dffc862132e3d2442e8c8905af0a68872a75db679640f7386f",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 121,
+      "language": "Python3",
+      "source_sha256": "ad594c185c6b9108729f420f404b8bce44f4b7a3229f8d98808c871d935e9ae7",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 560,
+      "language": "Python3",
+      "source_sha256": "51bd4ec728d9a874bd7529ca493a1653a76f03e6ae3a8a6d278fc83174fdeddc",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 7,
+      "language": "Python3",
+      "source_sha256": "08abc8a058fb43fb993836de33070660d52ccbae0fc0c60cefc089168de42104",
+      "status": "passed",
+      "checks": 87
+    },
+    {
+      "id": 146,
+      "language": "Python3",
+      "source_sha256": "11cedbfb9b469bfde59f60c5b0b50f5f592b077d6bc00099f2800f048eb75ec4",
+      "status": "passed",
+      "checks": 44579
+    },
+    {
+      "id": 20,
+      "language": "Python3",
+      "source_sha256": "eca076bfe54771d807557b20cef5a7772e671202f920a575f9964100a602b34a",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 21,
+      "language": "Python3",
+      "source_sha256": "f2f82dcd7b63cf3eeac6c45d829c32dab931e1a57ae4ca32c0fab6a663905437",
+      "status": "passed",
+      "checks": 249
+    },
+    {
+      "id": 380,
+      "language": "Python3",
+      "source_sha256": "340deabf2242596244f4e063920566be651742046631a9cc7011a82ca6d077f0",
+      "status": "passed",
+      "checks": 10006
+    },
+    {
+      "id": 33,
+      "language": "Python3",
+      "source_sha256": "7a6268f0ad15a3f0e1503878e326f96a039bf187baacf4758c34eff169464da3",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 11,
+      "language": "Python3",
+      "source_sha256": "0edec99be37df708dd6bdffafd4c24c3bed51e140cae34c4b930f71ead11b89b",
+      "status": "passed",
+      "checks": 75
+    },
+    {
+      "id": 399,
+      "language": "Python3",
+      "source_sha256": "da286eb1a4651f4a4c330b8657622229da5c8cc6c2d485a2eb41ba91853c583e",
+      "status": "passed",
+      "checks": 10
+    },
+    {
+      "id": 88,
+      "language": "Python3",
+      "source_sha256": "b11b373613fc7473432df652612e69fde94152b8e14750acac12bce1e88b6736",
+      "status": "passed",
+      "checks": 164
+    },
+    {
+      "id": 496,
+      "language": "Python3",
+      "source_sha256": "3d1942b1f3214af02f143c67af26b5326449777dc0a5952b7e409173fa237a0c",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 128,
+      "language": "Python3",
+      "source_sha256": "7fecd22f0ebfa02086794cc07472a1f9785a32ddd2326ecc7e79bc1e260001b0",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 136,
+      "language": "Python3",
+      "source_sha256": "4a316076d05a9284f3ddd81c7265ae551c10892c82493bd8d159b44a98864d32",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 875,
+      "language": "Python3",
+      "source_sha256": "ad2682aeb906099b5f4cb7db9c6085079135dda7318c4e114503c8df3212220a",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 169,
+      "language": "Python3",
+      "source_sha256": "2ebaba17f21830fd7c45c7fceb58cd19f05ff78169fb1f8a879f457b9785b466",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 611,
+      "language": "Python3",
+      "source_sha256": "00b45bc4245b8b4be3127eeec1388cc93cd639ca26befd2a21878c61026093cc",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 977,
+      "language": "Python3",
+      "source_sha256": "869b6ed274902c2b6c47d7195e71f654dac4e3d13f2d19310f2799a556681afb",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 198,
+      "language": "Python3",
+      "source_sha256": "40dc8b1edacdf46e9998fd4046b0e71b9b7b949ab5cd18c430012f8d3b270cb2",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 1929,
+      "language": "Python3",
+      "source_sha256": "6db3899a971139e8074c6395e3ada32fcd2be7eddff1a099f9f71cf92f8fcbbc",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 48,
+      "language": "Java",
+      "source_sha256": "778d2ba4ffabc345c89dca487769fa35edf3568a3a9fbb43892785f1f2fb5d31",
+      "status": "passed",
+      "checks": 10
+    },
+    {
+      "id": 209,
+      "language": "Python3",
+      "source_sha256": "096e7782091b77a3e6cdfc85343e72ad904e95b89ac531cd5dfd1b07448ec65e",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 410,
+      "language": "Python3",
+      "source_sha256": "354d7cc7d5d5391272a84f05a55e8d7fa5c46c8935be62dc977fd670ebf94fb4",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 78,
+      "language": "Python3",
+      "source_sha256": "e8177c8da8c77ec929ed51586828b5c85f9a5cd4f886833004fe425abc292ce1",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 347,
+      "language": "Python3",
+      "source_sha256": "78340326628245d6a3bb2436cec35202b6a7e208ecbe5fadbf731630878edb5b",
+      "status": "passed",
+      "checks": 106
+    },
+    {
+      "id": 27,
+      "language": "Python3",
+      "source_sha256": "550f53acac2063529077cce73403e9583beca7ffccd0b23f526ff00c1442602a",
+      "status": "passed",
+      "checks": 168
+    },
+    {
+      "id": 104,
+      "language": "Python3",
+      "source_sha256": "4b12f9ab5b58c73c394d0d4c91c200cfb537542fec6563132a224ed4280def10",
+      "status": "passed",
+      "checks": 54
+    },
+    {
+      "id": 98,
+      "language": "Python3",
+      "source_sha256": "b8b4d1230e97e4e37798364a54e8d46a1d6f8e1a547ddfd28e8bcc879d5ed597",
+      "status": "passed",
+      "checks": 55
+    },
+    {
+      "id": 6,
+      "language": "Python3",
+      "source_sha256": "882cac1355e6de16d2019adc0e4da976c84bc8094b119afc32052a9b11916b9c",
+      "status": "passed",
+      "checks": 10
+    },
+    {
+      "id": 16,
+      "language": "Python3",
+      "source_sha256": "5dae44ab968cc1e394d02dbe1e9f4212741be6012bfbc0b91432d266c223111e",
+      "status": "passed",
+      "checks": 56
+    },
+    {
+      "id": 92,
+      "language": "Python3",
+      "source_sha256": "cd265ccc250af226a86c7ad8846cdabc7ac3d982a99cd0755d2f655644973b93",
+      "status": "passed",
+      "checks": 249
+    },
+    {
+      "id": 704,
+      "language": "Java",
+      "source_sha256": "cc01574a938d6f6e2a4f885675209219a631d34aff7598d720ca93f38569b0a1",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 28,
+      "language": "Python3",
+      "source_sha256": "53aba0c89a57fbdd1a02f69d4d29956d99e05e7cb0cead2e17f70d1ae30b87fc",
+      "status": "passed",
+      "checks": 85
+    },
+    {
+      "id": 118,
+      "language": "C++",
+      "source_sha256": "3ed36f5874ad14c7c3cfc4058bb614d97d4b46610d97e7b00e8540487f154a4e",
+      "status": "passed",
+      "checks": 31
+    },
+    {
+      "id": 115,
+      "language": "Python3",
+      "source_sha256": "2c2e39d1016255b27b644615f77903ddb3c6e5998fd2a3db01f3a8d47635202a",
+      "status": "passed",
+      "checks": 85
+    },
+    {
+      "id": 215,
+      "language": "C++",
+      "source_sha256": "cb600f955f741909bc6ca043c1f976d5d51ae5fde2d87febc20c9cb954fa24f7",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 197,
+      "language": "MySQL",
+      "source_sha256": "54bded7af5a3d1b4e672ed0b2feeb91f8457997b69a82826b0d622939b983e86",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 836,
+      "language": "Python3",
+      "source_sha256": "e2c51ea3aacd22cc05a6129e7aa04f5171c612cb356fec89557ac0c421d11082",
+      "status": "passed",
+      "checks": 3
+    },
+    {
+      "id": 84,
+      "language": "Python3",
+      "source_sha256": "b0a52a44cd72a6cdc848801cffb90182f774798f2e713abfa64f75dee8c8a3ab",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 1169,
+      "language": "Python3",
+      "source_sha256": "577c070f89a11cceca69fc4346d6e1130870faa23dc9c99efd82c038e32befe0",
+      "status": "passed",
+      "checks": 43
+    },
+    {
+      "id": 35,
+      "language": "Python3",
+      "source_sha256": "53d2e007a05984f5861465f65f1ae1d5a5ff20d66fd8774748851ab09eb8a681",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 835,
+      "language": "Python3",
+      "source_sha256": "98c7beef8f13ddb7e4993d3d9cec8fb8e6a69ea4bcd27daa994580f9a973d23c",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 901,
+      "language": "C++",
+      "source_sha256": "a667199fc3a7ac460a4aa4377cb1e22eb8cf9465be04a5e1ee53a83b436d52ac",
+      "status": "passed",
+      "checks": 55
+    },
+    {
+      "id": 1658,
+      "language": "Python3",
+      "source_sha256": "b6ac9b4f61355faa08b82705917571b70074490dd3b3dc0fbe172995432747ca",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 1581,
+      "language": "MySQL",
+      "source_sha256": "ac101a4f5def2462114cf1837fef39e4b0cd69e7f889c985605828fdad171065",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 239,
+      "language": "Python3",
+      "source_sha256": "d87bc2dcab64aca18abe010fad55292428e36569d399703fc74a4755eec4d699",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 257,
+      "language": "Python3",
+      "source_sha256": "6227c6e98d1e82b859c5436f419394d819c750b0aeff91abae3e793285abcfa0",
+      "status": "passed",
+      "checks": 52
+    },
+    {
+      "id": 921,
+      "language": "Python3",
+      "source_sha256": "817d7b9f07f3890d8f3757e8855e819137c0ddfd76756addf817907827b71f09",
+      "status": "passed",
+      "checks": 34
+    },
+    {
+      "id": 1541,
+      "language": "Python3",
+      "source_sha256": "f094ff5e1152bf075e3fabdb28fc606b65e83c3e8f91881e76acd44ce88a7398",
+      "status": "passed",
+      "checks": 35
+    },
+    {
+      "id": 2778,
+      "language": "Python3",
+      "source_sha256": "a2898f7b5a59cd30fb321c121f5e27e1f088e4e0e40da652281f884842814d92",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 69,
+      "language": "Python3",
+      "source_sha256": "c1f975704c7f047c604f48c0f09dcb9fc20d4a79dab7069c551dfd164d797f5e",
+      "status": "passed",
+      "checks": 85
+    },
+    {
+      "id": 815,
+      "language": "Python3",
+      "source_sha256": "a6a7f4d29cc43ef0010f30bbcb8a5a91adf173e6b8e1d3efc846935997aa2e1e",
+      "status": "passed",
+      "checks": 55
+    },
+    {
+      "id": 217,
+      "language": "Python3",
+      "source_sha256": "564ae3ecc20e0b14dd67a8656000c0c9fc8acfa17365ae5d79ec09c296638a19",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 1569,
+      "language": "Python3",
+      "source_sha256": "bece7f4158a2c6d2a9012c75c93c3ca2d8639e3a1a4c29e1a853ce4a756ad577",
+      "status": "passed",
+      "checks": 10
+    },
+    {
+      "id": 74,
+      "language": "Python3",
+      "source_sha256": "a7ed2cc3610d4f27519aacc6092ed4911122c526006d7f5ebea44c5ec1815747",
+      "status": "passed",
+      "checks": 76
+    },
+    {
+      "id": 328,
+      "language": "Python3",
+      "source_sha256": "7603ce1dd1ab22df1979354f82dd574d3b0a0fc95311cd40b67ffed7b7de8888",
+      "status": "passed",
+      "checks": 255
+    },
+    {
+      "id": 767,
+      "language": "Python3",
+      "source_sha256": "8f13b4b2f0fa1b95c01e46b3c3729ac07d07932e4e770f5cd432c9db205c3471",
+      "status": "passed",
+      "checks": 209
+    },
+    {
+      "id": 402,
+      "language": "Python3",
+      "source_sha256": "1d4f1cdd34dbc1796fea5f11dfec46d75ae8b468a9f9b9d96589cc293e09086b",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 181,
+      "language": "MySQL",
+      "source_sha256": "80c9688fe329a57563f063a75996af342cbd1504cfb1f87e169a6dc4131ac485",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 1523,
+      "language": "Python3",
+      "source_sha256": "85588413a898d2ebd1f68775e01efe0fb031d2f9495e2f6ba605911bf86f67e5",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 260,
+      "language": "Python3",
+      "source_sha256": "bf65b283b001677d2fd865280070971b3dfa0caf6e7ff67fac0dc85ddc5a1676",
+      "status": "passed",
+      "checks": 166
+    },
+    {
+      "id": 57,
+      "language": "C++",
+      "source_sha256": "4df629909f00a257e85ed08ce3e86eccc9523f68c359dedadcd07bca1ccf3f1f",
+      "status": "passed",
+      "checks": 85
+    },
+    {
+      "id": 387,
+      "language": "Java",
+      "source_sha256": "bd97d6d8f6f3f27e18ae5211d68009462336cdc9b2a9204a7e6a1d084928a9ff",
+      "status": "passed",
+      "checks": 85
+    },
+    {
+      "id": 258,
+      "language": "Python3",
+      "source_sha256": "353883f8759adac1f5b4f0ca1df91e31851d7261242b8e82e4c075ea77941f8a",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 134,
+      "language": "Python3",
+      "source_sha256": "3b2a6a5ac167431faffe23e8bfb4e51b233c6452cf1399ec46171c71010c629a",
+      "status": "passed",
+      "checks": 83
+    },
+    {
+      "id": 200,
+      "language": "Python3",
+      "source_sha256": "51eef7f87fe8c3c7c97d50a09947abf5fae80f003ace204025057e2a4fbd9078",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 167,
+      "language": "Python3",
+      "source_sha256": "d5d5376e8f3619fb9f79ba50ce5813f8d6ec22ac7382974501ec1eb37fe14a5e",
+      "status": "passed",
+      "checks": 16
+    },
+    {
+      "id": 207,
+      "language": "Python3",
+      "source_sha256": "5c1b3c04a184038c6883b4eb0e9ae1fa118c83f59a651fdffaabf334c73e5dcf",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 1512,
+      "language": "Python3",
+      "source_sha256": "554bf33eb90924bf3742c33b978bb13184b3c8d4e567c3b41a39539d6db0e6b8",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 23,
+      "language": "Python3",
+      "source_sha256": "84649d3fcb6662dd3236862e0afd319eceb18ea815131dd9a9bf6f0e0a43592e",
+      "status": "passed",
+      "checks": 249
+    },
+    {
+      "id": 199,
+      "language": "Python3",
+      "source_sha256": "28b90fefffb1dd2b6e2ac7f6de2ab5b45957af24f743635006bb84065b53e2fb",
+      "status": "passed",
+      "checks": 53
+    },
+    {
+      "id": 1251,
+      "language": "MySQL",
+      "source_sha256": "ca56cfc2166f84b07000df5553e41cf054f8a95747f9e7a108c1191170c8baaa",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 32,
+      "language": "Python3",
+      "source_sha256": "060f4be4edf596843803008427299cedbe6f47bfc477429ba78ce559c3237a12",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 1661,
+      "language": "MySQL",
+      "source_sha256": "ad235c105c26f56b0d0b05c364e7c2f6d7498136d181875c9e33834570fc5d0b",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 17,
+      "language": "Python3",
+      "source_sha256": "1e9adaabf0d9c5e9a7e490be9e4f4ac569e7d2f8009ddb89006a1db963dde699",
+      "status": "passed",
+      "checks": 6
+    },
+    {
+      "id": 4067,
+      "language": "Python3",
+      "source_sha256": "d693cd468ee1e137487c9799f06c73c35424a4bc92bef9ec0d7388a0bc96f023",
+      "status": "passed",
+      "checks": 427
+    },
+    {
+      "id": 189,
+      "language": "Python3",
+      "source_sha256": "ba15efd624a13d7b8cc674553b882072a7c0d9c7493755c58532a711a8f07ea5",
+      "status": "passed",
+      "checks": 166
+    },
+    {
+      "id": 70,
+      "language": "Python3",
+      "source_sha256": "66cd83220e95ee6b0d6a1327cbeab11ed033218fcdea2ef221d2495962fa7b41",
+      "status": "passed",
+      "checks": 49
+    },
+    {
+      "id": 184,
+      "language": "MySQL",
+      "source_sha256": "20c9e3b86ce3acdbf744a8845f391b40b831bcdac6f1d3195dfd06fd0f4bd536",
+      "status": "passed",
+      "checks": 4
+    },
+    {
+      "id": 53,
+      "language": "Python3",
+      "source_sha256": "ccbaca31f790c1bd00a024159278cfcf8d346d08d5ce4466a0a69eeb939dac86",
+      "status": "passed",
+      "checks": 84
+    },
+    {
+      "id": 867,
+      "language": "Python3",
+      "source_sha256": "565932d87c252382e9f902dbaafc8a552615f6c083ead581ede2e754a51af45f",
+      "status": "passed",
+      "checks": 82
+    },
+    {
+      "id": 394,
+      "language": "Python3",
+      "source_sha256": "1f4328693666fa4b3b708c9c076db631b35c9d29c80c066a9402ce914d5bbdc6",
+      "status": "passed",
+      "checks": 5
+    }
+  ],
+  "new_leetcode_submissions": 0,
+  "total_checks": 61766,
+  "passed_problems": 89,
+  "status": "passed",
+  "cpp_version": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "javac_version": "javac 21.0.13.1"
+}

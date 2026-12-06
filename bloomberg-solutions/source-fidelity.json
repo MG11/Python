@@ -1,0 +1,386 @@
+{
+  "capture_date": "2026-12-06",
+  "normalization": "Remove sequential rendered line numbers; NBSP to space; final trailing whitespace to one newline. Internal content unchanged.",
+  "comparison": "Exact source equality with freshly reopened actual Accepted submission pages",
+  "accepted_sources_compared": 54,
+  "sources": [
+    {
+      "id": 1,
+      "submission_url": "https://leetcode.com/problems/two-sum/submissions/2120374026/",
+      "sha256": "28bac583970f3a8c1156a6007ec4643a0569fc815c1bae56717a4cd33adfe530",
+      "reopened_sha256": "28bac583970f3a8c1156a6007ec4643a0569fc815c1bae56717a4cd33adfe530",
+      "matches": true
+    },
+    {
+      "id": 2,
+      "submission_url": "https://leetcode.com/problems/add-two-numbers/submissions/2121148794/",
+      "sha256": "cd7a9bd84279b6540269104f43cbaefeee365e5c5f117cdfcee2f811e94fa789",
+      "reopened_sha256": "cd7a9bd84279b6540269104f43cbaefeee365e5c5f117cdfcee2f811e94fa789",
+      "matches": true
+    },
+    {
+      "id": 14,
+      "submission_url": "https://leetcode.com/problems/longest-common-prefix/submissions/609042990/",
+      "sha256": "325b4523a9260657d5423241266c611eebfe1e5f70f196071c4522341ab0e8e3",
+      "reopened_sha256": "325b4523a9260657d5423241266c611eebfe1e5f70f196071c4522341ab0e8e3",
+      "matches": true
+    },
+    {
+      "id": 22,
+      "submission_url": "https://leetcode.com/problems/generate-parentheses/submissions/658021454/",
+      "sha256": "bc604ebd523b249558c7eef549b6885164eebaf6f20d00a0bd9d68100b8d6f1c",
+      "reopened_sha256": "bc604ebd523b249558c7eef549b6885164eebaf6f20d00a0bd9d68100b8d6f1c",
+      "matches": true
+    },
+    {
+      "id": 42,
+      "submission_url": "https://leetcode.com/problems/trapping-rain-water/submissions/537521862/",
+      "sha256": "706041987a64a1c4184af0b2a650e6d1edfc0157bb4dffcd93ab0c0d407f263d",
+      "reopened_sha256": "706041987a64a1c4184af0b2a650e6d1edfc0157bb4dffcd93ab0c0d407f263d",
+      "matches": true
+    },
+    {
+      "id": 56,
+      "submission_url": "https://leetcode.com/problems/merge-intervals/submissions/2122944936/",
+      "sha256": "e0bb2d67675531dffc862132e3d2442e8c8905af0a68872a75db679640f7386f",
+      "reopened_sha256": "e0bb2d67675531dffc862132e3d2442e8c8905af0a68872a75db679640f7386f",
+      "matches": true
+    },
+    {
+      "id": 121,
+      "submission_url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/submissions/2205548348/",
+      "sha256": "ad594c185c6b9108729f420f404b8bce44f4b7a3229f8d98808c871d935e9ae7",
+      "reopened_sha256": "ad594c185c6b9108729f420f404b8bce44f4b7a3229f8d98808c871d935e9ae7",
+      "matches": true
+    },
+    {
+      "id": 560,
+      "submission_url": "https://leetcode.com/problems/subarray-sum-equals-k/submissions/617122396/",
+      "sha256": "51bd4ec728d9a874bd7529ca493a1653a76f03e6ae3a8a6d278fc83174fdeddc",
+      "reopened_sha256": "51bd4ec728d9a874bd7529ca493a1653a76f03e6ae3a8a6d278fc83174fdeddc",
+      "matches": true
+    },
+    {
+      "id": 7,
+      "submission_url": "https://leetcode.com/problems/reverse-integer/submissions/648706020/",
+      "sha256": "08abc8a058fb43fb993836de33070660d52ccbae0fc0c60cefc089168de42104",
+      "reopened_sha256": "08abc8a058fb43fb993836de33070660d52ccbae0fc0c60cefc089168de42104",
+      "matches": true
+    },
+    {
+      "id": 146,
+      "submission_url": "https://leetcode.com/problems/lru-cache/submissions/2122828214/",
+      "sha256": "11cedbfb9b469bfde59f60c5b0b50f5f592b077d6bc00099f2800f048eb75ec4",
+      "reopened_sha256": "11cedbfb9b469bfde59f60c5b0b50f5f592b077d6bc00099f2800f048eb75ec4",
+      "matches": true
+    },
+    {
+      "id": 20,
+      "submission_url": "https://leetcode.com/problems/valid-parentheses/submissions/2123043311/",
+      "sha256": "eca076bfe54771d807557b20cef5a7772e671202f920a575f9964100a602b34a",
+      "reopened_sha256": "eca076bfe54771d807557b20cef5a7772e671202f920a575f9964100a602b34a",
+      "matches": true
+    },
+    {
+      "id": 21,
+      "submission_url": "https://leetcode.com/problems/merge-two-sorted-lists/submissions/1846062273/",
+      "sha256": "f2f82dcd7b63cf3eeac6c45d829c32dab931e1a57ae4ca32c0fab6a663905437",
+      "reopened_sha256": "f2f82dcd7b63cf3eeac6c45d829c32dab931e1a57ae4ca32c0fab6a663905437",
+      "matches": true
+    },
+    {
+      "id": 380,
+      "submission_url": "https://leetcode.com/problems/insert-delete-getrandom-o1/submissions/1336055709/",
+      "sha256": "340deabf2242596244f4e063920566be651742046631a9cc7011a82ca6d077f0",
+      "reopened_sha256": "340deabf2242596244f4e063920566be651742046631a9cc7011a82ca6d077f0",
+      "matches": true
+    },
+    {
+      "id": 33,
+      "submission_url": "https://leetcode.com/problems/search-in-rotated-sorted-array/submissions/1505036715/",
+      "sha256": "7a6268f0ad15a3f0e1503878e326f96a039bf187baacf4758c34eff169464da3",
+      "reopened_sha256": "7a6268f0ad15a3f0e1503878e326f96a039bf187baacf4758c34eff169464da3",
+      "matches": true
+    },
+    {
+      "id": 11,
+      "submission_url": "https://leetcode.com/problems/container-with-most-water/submissions/2138407064/",
+      "sha256": "0edec99be37df708dd6bdffafd4c24c3bed51e140cae34c4b930f71ead11b89b",
+      "reopened_sha256": "0edec99be37df708dd6bdffafd4c24c3bed51e140cae34c4b930f71ead11b89b",
+      "matches": true
+    },
+    {
+      "id": 88,
+      "submission_url": "https://leetcode.com/problems/merge-sorted-array/submissions/1315189048/",
+      "sha256": "b11b373613fc7473432df652612e69fde94152b8e14750acac12bce1e88b6736",
+      "reopened_sha256": "b11b373613fc7473432df652612e69fde94152b8e14750acac12bce1e88b6736",
+      "matches": true
+    },
+    {
+      "id": 128,
+      "submission_url": "https://leetcode.com/problems/longest-consecutive-sequence/submissions/2111913419/",
+      "sha256": "7fecd22f0ebfa02086794cc07472a1f9785a32ddd2326ecc7e79bc1e260001b0",
+      "reopened_sha256": "7fecd22f0ebfa02086794cc07472a1f9785a32ddd2326ecc7e79bc1e260001b0",
+      "matches": true
+    },
+    {
+      "id": 136,
+      "submission_url": "https://leetcode.com/problems/single-number/submissions/2115934943/",
+      "sha256": "4a316076d05a9284f3ddd81c7265ae551c10892c82493bd8d159b44a98864d32",
+      "reopened_sha256": "4a316076d05a9284f3ddd81c7265ae551c10892c82493bd8d159b44a98864d32",
+      "matches": true
+    },
+    {
+      "id": 875,
+      "submission_url": "https://leetcode.com/problems/koko-eating-bananas/submissions/2205576548/",
+      "sha256": "ad2682aeb906099b5f4cb7db9c6085079135dda7318c4e114503c8df3212220a",
+      "reopened_sha256": "ad2682aeb906099b5f4cb7db9c6085079135dda7318c4e114503c8df3212220a",
+      "matches": true
+    },
+    {
+      "id": 169,
+      "submission_url": "https://leetcode.com/problems/majority-element/submissions/1322989152/",
+      "sha256": "2ebaba17f21830fd7c45c7fceb58cd19f05ff78169fb1f8a879f457b9785b466",
+      "reopened_sha256": "2ebaba17f21830fd7c45c7fceb58cd19f05ff78169fb1f8a879f457b9785b466",
+      "matches": true
+    },
+    {
+      "id": 977,
+      "submission_url": "https://leetcode.com/problems/squares-of-a-sorted-array/submissions/2106922337/",
+      "sha256": "869b6ed274902c2b6c47d7195e71f654dac4e3d13f2d19310f2799a556681afb",
+      "reopened_sha256": "869b6ed274902c2b6c47d7195e71f654dac4e3d13f2d19310f2799a556681afb",
+      "matches": true
+    },
+    {
+      "id": 198,
+      "submission_url": "https://leetcode.com/problems/house-robber/submissions/1477963619/",
+      "sha256": "40dc8b1edacdf46e9998fd4046b0e71b9b7b949ab5cd18c430012f8d3b270cb2",
+      "reopened_sha256": "40dc8b1edacdf46e9998fd4046b0e71b9b7b949ab5cd18c430012f8d3b270cb2",
+      "matches": true
+    },
+    {
+      "id": 1929,
+      "submission_url": "https://leetcode.com/problems/concatenation-of-array/submissions/2138377396/",
+      "sha256": "6db3899a971139e8074c6395e3ada32fcd2be7eddff1a099f9f71cf92f8fcbbc",
+      "reopened_sha256": "6db3899a971139e8074c6395e3ada32fcd2be7eddff1a099f9f71cf92f8fcbbc",
+      "matches": true
+    },
+    {
+      "id": 48,
+      "submission_url": "https://leetcode.com/problems/rotate-image/submissions/565627373/",
+      "sha256": "778d2ba4ffabc345c89dca487769fa35edf3568a3a9fbb43892785f1f2fb5d31",
+      "reopened_sha256": "778d2ba4ffabc345c89dca487769fa35edf3568a3a9fbb43892785f1f2fb5d31",
+      "matches": true
+    },
+    {
+      "id": 209,
+      "submission_url": "https://leetcode.com/problems/minimum-size-subarray-sum/submissions/1330963695/",
+      "sha256": "096e7782091b77a3e6cdfc85343e72ad904e95b89ac531cd5dfd1b07448ec65e",
+      "reopened_sha256": "096e7782091b77a3e6cdfc85343e72ad904e95b89ac531cd5dfd1b07448ec65e",
+      "matches": true
+    },
+    {
+      "id": 78,
+      "submission_url": "https://leetcode.com/problems/subsets/submissions/2207361443/",
+      "sha256": "e8177c8da8c77ec929ed51586828b5c85f9a5cd4f886833004fe425abc292ce1",
+      "reopened_sha256": "e8177c8da8c77ec929ed51586828b5c85f9a5cd4f886833004fe425abc292ce1",
+      "matches": true
+    },
+    {
+      "id": 347,
+      "submission_url": "https://leetcode.com/problems/top-k-frequent-elements/submissions/2110542059/",
+      "sha256": "78340326628245d6a3bb2436cec35202b6a7e208ecbe5fadbf731630878edb5b",
+      "reopened_sha256": "78340326628245d6a3bb2436cec35202b6a7e208ecbe5fadbf731630878edb5b",
+      "matches": true
+    },
+    {
+      "id": 27,
+      "submission_url": "https://leetcode.com/problems/remove-element/submissions/1321539245/",
+      "sha256": "550f53acac2063529077cce73403e9583beca7ffccd0b23f526ff00c1442602a",
+      "reopened_sha256": "550f53acac2063529077cce73403e9583beca7ffccd0b23f526ff00c1442602a",
+      "matches": true
+    },
+    {
+      "id": 104,
+      "submission_url": "https://leetcode.com/problems/maximum-depth-of-binary-tree/submissions/2147939705/",
+      "sha256": "4b12f9ab5b58c73c394d0d4c91c200cfb537542fec6563132a224ed4280def10",
+      "reopened_sha256": "4b12f9ab5b58c73c394d0d4c91c200cfb537542fec6563132a224ed4280def10",
+      "matches": true
+    },
+    {
+      "id": 98,
+      "submission_url": "https://leetcode.com/problems/validate-binary-search-tree/submissions/1390764664/",
+      "sha256": "b8b4d1230e97e4e37798364a54e8d46a1d6f8e1a547ddfd28e8bcc879d5ed597",
+      "reopened_sha256": "b8b4d1230e97e4e37798364a54e8d46a1d6f8e1a547ddfd28e8bcc879d5ed597",
+      "matches": true
+    },
+    {
+      "id": 704,
+      "submission_url": "https://leetcode.com/problems/binary-search/submissions/578585590/",
+      "sha256": "cc01574a938d6f6e2a4f885675209219a631d34aff7598d720ca93f38569b0a1",
+      "reopened_sha256": "cc01574a938d6f6e2a4f885675209219a631d34aff7598d720ca93f38569b0a1",
+      "matches": true
+    },
+    {
+      "id": 118,
+      "submission_url": "https://leetcode.com/problems/pascals-triangle/submissions/580289400/",
+      "sha256": "3ed36f5874ad14c7c3cfc4058bb614d97d4b46610d97e7b00e8540487f154a4e",
+      "reopened_sha256": "3ed36f5874ad14c7c3cfc4058bb614d97d4b46610d97e7b00e8540487f154a4e",
+      "matches": true
+    },
+    {
+      "id": 215,
+      "submission_url": "https://leetcode.com/problems/kth-largest-element-in-an-array/submissions/603894917/",
+      "sha256": "cb600f955f741909bc6ca043c1f976d5d51ae5fde2d87febc20c9cb954fa24f7",
+      "reopened_sha256": "cb600f955f741909bc6ca043c1f976d5d51ae5fde2d87febc20c9cb954fa24f7",
+      "matches": true
+    },
+    {
+      "id": 84,
+      "submission_url": "https://leetcode.com/problems/largest-rectangle-in-histogram/submissions/566262149/",
+      "sha256": "b0a52a44cd72a6cdc848801cffb90182f774798f2e713abfa64f75dee8c8a3ab",
+      "reopened_sha256": "b0a52a44cd72a6cdc848801cffb90182f774798f2e713abfa64f75dee8c8a3ab",
+      "matches": true
+    },
+    {
+      "id": 35,
+      "submission_url": "https://leetcode.com/problems/search-insert-position/submissions/1339537969/",
+      "sha256": "53d2e007a05984f5861465f65f1ae1d5a5ff20d66fd8774748851ab09eb8a681",
+      "reopened_sha256": "53d2e007a05984f5861465f65f1ae1d5a5ff20d66fd8774748851ab09eb8a681",
+      "matches": true
+    },
+    {
+      "id": 901,
+      "submission_url": "https://leetcode.com/problems/online-stock-span/submissions/605876246/",
+      "sha256": "a667199fc3a7ac460a4aa4377cb1e22eb8cf9465be04a5e1ee53a83b436d52ac",
+      "reopened_sha256": "a667199fc3a7ac460a4aa4377cb1e22eb8cf9465be04a5e1ee53a83b436d52ac",
+      "matches": true
+    },
+    {
+      "id": 239,
+      "submission_url": "https://leetcode.com/problems/sliding-window-maximum/submissions/2169891361/",
+      "sha256": "d87bc2dcab64aca18abe010fad55292428e36569d399703fc74a4755eec4d699",
+      "reopened_sha256": "d87bc2dcab64aca18abe010fad55292428e36569d399703fc74a4755eec4d699",
+      "matches": true
+    },
+    {
+      "id": 217,
+      "submission_url": "https://leetcode.com/problems/contains-duplicate/submissions/2106886212/",
+      "sha256": "564ae3ecc20e0b14dd67a8656000c0c9fc8acfa17365ae5d79ec09c296638a19",
+      "reopened_sha256": "564ae3ecc20e0b14dd67a8656000c0c9fc8acfa17365ae5d79ec09c296638a19",
+      "matches": true
+    },
+    {
+      "id": 74,
+      "submission_url": "https://leetcode.com/problems/search-a-2d-matrix/submissions/649285627/",
+      "sha256": "a7ed2cc3610d4f27519aacc6092ed4911122c526006d7f5ebea44c5ec1815747",
+      "reopened_sha256": "a7ed2cc3610d4f27519aacc6092ed4911122c526006d7f5ebea44c5ec1815747",
+      "matches": true
+    },
+    {
+      "id": 328,
+      "submission_url": "https://leetcode.com/problems/odd-even-linked-list/submissions/588133422/",
+      "sha256": "7603ce1dd1ab22df1979354f82dd574d3b0a0fc95311cd40b67ffed7b7de8888",
+      "reopened_sha256": "7603ce1dd1ab22df1979354f82dd574d3b0a0fc95311cd40b67ffed7b7de8888",
+      "matches": true
+    },
+    {
+      "id": 57,
+      "submission_url": "https://leetcode.com/problems/insert-interval/submissions/603998682/",
+      "sha256": "4df629909f00a257e85ed08ce3e86eccc9523f68c359dedadcd07bca1ccf3f1f",
+      "reopened_sha256": "4df629909f00a257e85ed08ce3e86eccc9523f68c359dedadcd07bca1ccf3f1f",
+      "matches": true
+    },
+    {
+      "id": 387,
+      "submission_url": "https://leetcode.com/problems/first-unique-character-in-a-string/submissions/580807778/",
+      "sha256": "bd97d6d8f6f3f27e18ae5211d68009462336cdc9b2a9204a7e6a1d084928a9ff",
+      "reopened_sha256": "bd97d6d8f6f3f27e18ae5211d68009462336cdc9b2a9204a7e6a1d084928a9ff",
+      "matches": true
+    },
+    {
+      "id": 134,
+      "submission_url": "https://leetcode.com/problems/gas-station/submissions/1335887413/",
+      "sha256": "3b2a6a5ac167431faffe23e8bfb4e51b233c6452cf1399ec46171c71010c629a",
+      "reopened_sha256": "3b2a6a5ac167431faffe23e8bfb4e51b233c6452cf1399ec46171c71010c629a",
+      "matches": true
+    },
+    {
+      "id": 200,
+      "submission_url": "https://leetcode.com/problems/number-of-islands/submissions/2122890877/",
+      "sha256": "51eef7f87fe8c3c7c97d50a09947abf5fae80f003ace204025057e2a4fbd9078",
+      "reopened_sha256": "51eef7f87fe8c3c7c97d50a09947abf5fae80f003ace204025057e2a4fbd9078",
+      "matches": true
+    },
+    {
+      "id": 167,
+      "submission_url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/1328370353/",
+      "sha256": "d5d5376e8f3619fb9f79ba50ce5813f8d6ec22ac7382974501ec1eb37fe14a5e",
+      "reopened_sha256": "d5d5376e8f3619fb9f79ba50ce5813f8d6ec22ac7382974501ec1eb37fe14a5e",
+      "matches": true
+    },
+    {
+      "id": 207,
+      "submission_url": "https://leetcode.com/problems/course-schedule/submissions/2152343572/",
+      "sha256": "5c1b3c04a184038c6883b4eb0e9ae1fa118c83f59a651fdffaabf334c73e5dcf",
+      "reopened_sha256": "5c1b3c04a184038c6883b4eb0e9ae1fa118c83f59a651fdffaabf334c73e5dcf",
+      "matches": true
+    },
+    {
+      "id": 23,
+      "submission_url": "https://leetcode.com/problems/merge-k-sorted-lists/submissions/1848181963/",
+      "sha256": "84649d3fcb6662dd3236862e0afd319eceb18ea815131dd9a9bf6f0e0a43592e",
+      "reopened_sha256": "84649d3fcb6662dd3236862e0afd319eceb18ea815131dd9a9bf6f0e0a43592e",
+      "matches": true
+    },
+    {
+      "id": 199,
+      "submission_url": "https://leetcode.com/problems/binary-tree-right-side-view/submissions/597291097/",
+      "sha256": "28b90fefffb1dd2b6e2ac7f6de2ab5b45957af24f743635006bb84065b53e2fb",
+      "reopened_sha256": "28b90fefffb1dd2b6e2ac7f6de2ab5b45957af24f743635006bb84065b53e2fb",
+      "matches": true
+    },
+    {
+      "id": 17,
+      "submission_url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/submissions/651148031/",
+      "sha256": "1e9adaabf0d9c5e9a7e490be9e4f4ac569e7d2f8009ddb89006a1db963dde699",
+      "reopened_sha256": "1e9adaabf0d9c5e9a7e490be9e4f4ac569e7d2f8009ddb89006a1db963dde699",
+      "matches": true
+    },
+    {
+      "id": 189,
+      "submission_url": "https://leetcode.com/problems/rotate-array/submissions/1323014427/",
+      "sha256": "ba15efd624a13d7b8cc674553b882072a7c0d9c7493755c58532a711a8f07ea5",
+      "reopened_sha256": "ba15efd624a13d7b8cc674553b882072a7c0d9c7493755c58532a711a8f07ea5",
+      "matches": true
+    },
+    {
+      "id": 70,
+      "submission_url": "https://leetcode.com/problems/climbing-stairs/submissions/638822117/",
+      "sha256": "66cd83220e95ee6b0d6a1327cbeab11ed033218fcdea2ef221d2495962fa7b41",
+      "reopened_sha256": "66cd83220e95ee6b0d6a1327cbeab11ed033218fcdea2ef221d2495962fa7b41",
+      "matches": true
+    },
+    {
+      "id": 53,
+      "submission_url": "https://leetcode.com/problems/maximum-subarray/submissions/2150378122/",
+      "sha256": "ccbaca31f790c1bd00a024159278cfcf8d346d08d5ce4466a0a69eeb939dac86",
+      "reopened_sha256": "ccbaca31f790c1bd00a024159278cfcf8d346d08d5ce4466a0a69eeb939dac86",
+      "matches": true
+    },
+    {
+      "id": 867,
+      "submission_url": "https://leetcode.com/problems/transpose-matrix/submissions/563085428/",
+      "sha256": "565932d87c252382e9f902dbaafc8a552615f6c083ead581ede2e754a51af45f",
+      "reopened_sha256": "565932d87c252382e9f902dbaafc8a552615f6c083ead581ede2e754a51af45f",
+      "matches": true
+    },
+    {
+      "id": 394,
+      "submission_url": "https://leetcode.com/problems/decode-string/submissions/2205561175/",
+      "sha256": "1f4328693666fa4b3b708c9c076db631b35c9d29c80c066a9402ce914d5bbdc6",
+      "reopened_sha256": "1f4328693666fa4b3b708c9c076db631b35c9d29c80c066a9402ce914d5bbdc6",
+      "matches": true
+    }
+  ]
+}
